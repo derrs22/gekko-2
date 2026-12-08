@@ -11,7 +11,7 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-HOSTING_FILES = ("AGENTS.md", "firebase.json", "wrangler.json", "tools/build_hosted_demo.py",
+HOSTING_FILES = (".gitattributes", "AGENTS.md", "firebase.json", "wrangler.json", "tools/build_hosted_demo.py",
                  "docs/HOSTING.md", "RELEASE_STATUS.md")
 FILES = ('START HERE.txt', 'docs/PRIVATE_BETA_INVITE.md', 'docs/PRIVATE_BETA_TEST.md', 'docs/PRIVATE_BETA_FEEDBACK.md', 'docs/FIRST_RUN_REVIEW_20261019.md', 'docs/ESLINT_COMPATIBILITY_20261019.json', 'docs/upstream-notices/definitelytyped-json5-LICENSE.txt', 'docs/upstream-notices/definitelytyped-json5-definition.txt', "docs/REOPEN_HISTORY_FIT_20261018.md", "docs/USABILITY_REPAIR_20261017.md", "docs/FRIEND_STARTER_20261014.md", "Start Gekko 2.cmd", "tools/build_friend_bundle.py", "docs/LAYOUT_SEPARATION_20261014.md", "docs/ANALYSIS_WORKSPACE_20261014.md", "docs/PAPER_ACCEPTANCE_20261013.md", "docs/RELEASE_FOLLOWUP_20261013.md", "docs/ESLINT_COMPATIBILITY_20261013.json", "docs/upstream-notices/natural-compare-LICENSE.txt", "docs/upstream-notices/natural-compare-README.txt", "docs/TOOLING_SECURITY_20261013.md", "docs/DEPENDENCY_STATUS_20261013.json", "docs/DEPENDENCY_RUNTIME_AUDIT_20261013.json", "docs/DEPENDENCY_AUDIT_20261011.json", "dashboard/tests/lint-policy.json", "dashboard/vendor/next-lint/README.md", "dashboard/vendor/next-lint/SOURCE.json", "dashboard/vendor/next-lint/UPSTREAM_PACKAGE.json", "dashboard/vendor/next-lint/LICENSE.txt", "docs/UPSTREAM_NOTICE_REVIEW_20261013.md", "docs/upstream-notices/fancy-canvas-LICENSE.txt",
          "docs/upstream-notices/keyv-LICENSE.txt", "docs/upstream-notices/random-user-agent-LICENSE.txt",

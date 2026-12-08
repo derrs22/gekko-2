@@ -198,8 +198,12 @@ def test_keyboard_stop_releases_both_servers_and_preserves_workspace(tmp_path, c
     assert keys[0] != keys[1] and all(len(key) >= 32 for key in keys)
     assert all(stop.is_set() and not thread.is_alive() for stop, thread in scanners)
     for server in servers:
+        assert server.fileno() == -1
         with socket.socket() as probe:
+            # Match the launcher when an accepted connection is still in TIME_WAIT.
+            probe.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, server.allow_reuse_address)
             probe.bind(server.server_address)
+            probe.listen()
     restarted = local_api.PaperWorkspace(database)
     assert restarted.snapshot()["desk"]["settings"]["capital"] == "500"
     assert "Ctrl+C stops" in capsys.readouterr().out
