@@ -5,10 +5,10 @@ The paper simulator, provider connections, model calls and journal run in a
 local copy. The demo build disables bridge requests and serves a Content Security
 Policy that restricts connections to its own origin.
 
-The public demo is served on [Firebase Hosting](https://gekko2-paper.web.app)
-with Spark. This repository includes the matching configuration for a
-Cloudflare Workers Static Assets mirror. Static asset requests on Cloudflare
-are free and unlimited.
+The public demo runs on [Firebase Hosting](https://gekko2-paper.web.app) with
+Spark and has a [Cloudflare mirror](https://gekko2-paper.tvnasken.workers.dev)
+using Workers Static Assets. Static asset requests on Cloudflare are free
+and unlimited.
 On Firebase Spark, exceeding the free monthly transfer allowance can pause
 Hosting until the next month.
 [Firebase Hosting quotas](https://firebase.google.com/docs/hosting/usage-quotas-pricing)
