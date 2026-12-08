@@ -1,0 +1,64 @@
+/* The working desk stays calm while the observatory moves around it. */
+.cosmos-app .paper-connection {
+  position:relative;
+  padding:clamp(20px,3vw,36px);
+  border-radius:2px;
+  background:color-mix(in srgb,var(--orbit-panel) 88%,transparent);
+  box-shadow:none;
+}
+.cosmos-app .paper-connection::before,.cosmos-app .paper-connection::after { content:""; position:absolute; width:18px; height:18px; border-color:var(--accent); border-style:solid; opacity:.65; pointer-events:none; }
+.cosmos-app .paper-connection::before { inset:-1px auto auto -1px; border-width:1px 0 0 1px; }
+.cosmos-app .paper-connection::after { inset:auto -1px -1px auto; border-width:0 1px 1px 0; }
+.cosmos-app .paper-connection > .section-heading { gap:16px; flex-wrap:wrap; }
+.cosmos-app .paper-connection h2 { font:30px/1.1 "Instrument Serif",Georgia,serif; letter-spacing:-.6px; }
+.cosmos-app .paper-connection > .section-heading > span { color:var(--muted); font-size:11px; letter-spacing:.04em; }
+.cosmos-app .paper-connection p { max-width:80ch; line-height:1.7; overflow-wrap:anywhere; }
+.cosmos-app .paper-connection .context-note { color:var(--muted); }
+.cosmos-app .paper-desk-form { align-items:start; column-gap:24px; row-gap:16px; }
+.cosmos-app .paper-desk-form label { margin:0; }
+.cosmos-app .paper-desk-form :is(input,select,textarea) { min-height:46px; border-radius:8px; }
+.cosmos-app .paper-desk-form :is(input,select,textarea):hover:not(:disabled) { border-color:var(--quiet); }
+.cosmos-app .paper-desk-form :is(input,select,textarea):disabled { opacity:.65; cursor:not-allowed; }
+.cosmos-app .paper-desk-form label.research-attestation { display:flex; align-items:flex-start; gap:12px; line-height:1.6; }
+.cosmos-app .paper-desk-form label.research-attestation input { width:18px; height:18px; min-height:18px; margin-top:3px; flex:0 0 18px; accent-color:var(--accent); }
+.cosmos-app .paper-connection .paper-evidence { border-top:0; margin:18px 0; }
+.cosmos-app .paper-evidence > summary { min-height:44px; line-height:1.6; }
+.cosmos-app .paper-evidence[open] > summary { color:var(--accent); }
+.cosmos-app .paper-account-grid { padding-block:20px; border-block:1px solid var(--line); }
+.cosmos-app .paper-account-grid dd { font-variant-numeric:tabular-nums; overflow-wrap:anywhere; }
+.cosmos-app .paper-workflow {
+  display:flex; flex-wrap:wrap; gap:12px 28px;
+  padding:16px 0; margin:20px 0; list-style:none;
+  border-block:1px solid var(--line); counter-reset:paper-step;
+}
+.cosmos-app .paper-workflow li { display:flex; align-items:center; gap:10px; color:var(--muted); font-size:12px; counter-increment:paper-step; }
+.cosmos-app .paper-workflow li::before { content:counter(paper-step,decimal-leading-zero); display:grid; place-items:center; flex:none; width:38px; height:38px; border:1px solid var(--line); border-radius:50%; color:var(--accent); font:16px "Instrument Serif",serif; }
+.cosmos-app .paper-confirmation { padding:18px; border:1px solid var(--accent); border-radius:10px; background:var(--accent-soft); width:100%; }
+.cosmos-app .paper-feedback { color:var(--text); border-left:2px solid var(--positive); padding:14px 18px; background:var(--accent-soft); border-radius:0 8px 8px 0; }
+.cosmos-app :is(.paper-feedback,.paper-confirmation):focus { outline:2px solid var(--accent); outline-offset:5px; }
+.cosmos-app .paper-connection .toolbar-buttons { flex-wrap:wrap; gap:10px; }
+.cosmos-app .paper-connection .empty-state { padding:32px 0 14px; text-align:left; }
+.cosmos-app .paper-connection .empty-state p { margin:10px 0 0; max-width:64ch; }
+.cosmos-app .paper-quotes > span { border-left:1px solid var(--line); padding:4px 16px; }
+.cosmos-app .paper-quotes .quiet-button { margin-top:10px; display:flex; }
+.cosmos-app .research-timeline li > div { flex-wrap:wrap; gap:8px 20px; }
+.cosmos-app .research-watchlist > div { padding:18px 0; border-bottom:1px solid var(--line); }
+.cosmos-app .paper-event-list strong { overflow-wrap:anywhere; }
+.cosmos-app .paper-ai-model { min-width:0; overflow-wrap:anywhere; }
+.cosmos-app .practice-step-marker { display:flex; align-items:center; gap:24px; }
+.cosmos-app .practice-step-marker p { white-space:nowrap; }
+.cosmos-app .practice-step-marker progress { appearance:none; width:100%; height:3px; border:0; background:var(--line); color:var(--accent); border-radius:3px; overflow:hidden; }
+.cosmos-app .practice-step-marker progress::-webkit-progress-bar { background:var(--line); }
+.cosmos-app .practice-step-marker progress::-webkit-progress-value { background:var(--accent); }
+.cosmos-app .practice-step-marker progress::-moz-progress-bar { background:var(--accent); }
+.cosmos-app .practice-guide :is(button,input,select,textarea,summary):focus-visible,
+.cosmos-app .paper-connection :is(button,input,select,textarea,summary,a):focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+@media(max-width:600px) {
+  .cosmos-app .paper-connection { padding:20px 16px; border-radius:2px; }
+  .cosmos-app .paper-connection h2 { font-size:27px; }
+  .cosmos-app .paper-connection > .section-heading { align-items:flex-start; }
+  .cosmos-app .paper-connection .toolbar-buttons { align-items:stretch; }
+  .cosmos-app .paper-connection .toolbar-buttons > button { flex:1 1 auto; }
+  .cosmos-app .paper-confirmation button { display:block; width:100%; margin:10px 0 0; }
+  .cosmos-app .paper-workflow { gap:12px; }
+}

@@ -1,0 +1,88 @@
+.cosmos-app[data-view="markets"] .cosmos-main { padding-top:20px; }
+.cosmos-app[data-view="markets"] .page-heading { margin:10px auto 16px; }
+.cosmos-app[data-view="markets"] .page-heading h1 { font-size:28px;line-height:1.15;letter-spacing:-.5px;max-width:none; }
+.cosmos-app[data-view="markets"] .page-heading p { margin-top:4px;font-size:11px; }
+.cosmos-app .stock-research-workspace { display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;max-width:1280px;width:100%;min-width:0;margin-inline:auto;padding:18px 22px 22px;border:1px solid var(--line);border-radius:12px;background:rgba(6,12,25,.95); }
+.cosmos-app[data-theme="light"] .stock-research-workspace { background:rgba(251,249,255,.97); }
+.cosmos-app .stock-research-workspace > * { grid-column:1/-1; }
+.cosmos-app .stock-workspace-heading { display:flex;justify-content:space-between;align-items:center;gap:16px; }
+.cosmos-app .stock-workspace-heading h2 { display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0;font:22px/1.15 "Instrument Serif",Georgia,serif;color:var(--text); }
+.cosmos-app .stock-workspace-heading h2 span { color:var(--muted);font:10px "Instrument Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase; }
+.cosmos-app .stock-workspace-heading .quiet-button { flex:none; }
+.cosmos-app .stock-research-form { display:grid;grid-template-columns:minmax(150px,220px) auto minmax(0,1fr);align-items:end;justify-content:start;gap:10px 14px; }
+.cosmos-app .stock-research-form label { display:grid;gap:5px;font-size:11px;color:var(--muted); }
+.cosmos-app .stock-research-form input { width:100%;min-width:0;box-sizing:border-box;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);font:600 17px "Instrument Sans",sans-serif;padding:10px 12px;letter-spacing:.04em;text-transform:uppercase; }
+.cosmos-app .stock-research-form .primary-button { min-height:43px; }
+.cosmos-app .stock-research-form > p { grid-column:3;margin:0;max-width:58ch;align-self:center; }
+.cosmos-app .stock-research-form .stock-news-consent { grid-column:1/-1;display:flex;align-items:flex-start;gap:9px;max-width:none;line-height:1.6; }
+.cosmos-app .stock-news-consent input { flex:none;width:18px;height:18px;padding:0;margin-top:2px;accent-color:var(--accent); }
+.cosmos-app .stock-assumptions { margin:0;max-width:100ch; }
+.cosmos-app .stock-symbols { grid-column:1;display:flex;flex-wrap:wrap;gap:8px;align-items:center; }
+.cosmos-app .stock-symbols .quiet-button { min-width:58px;min-height:34px;padding:7px 10px; }
+.cosmos-app .stock-symbols button[aria-pressed="true"] { border-color:var(--accent);background:var(--accent-soft);color:var(--text); }
+.cosmos-app .stock-saved-rules { grid-column:2;display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap;padding-block:8px;border-block:1px solid var(--line);font-size:11px;color:var(--muted); }
+.cosmos-app .stock-saved-rules strong { text-transform:capitalize;color:var(--text); }
+.cosmos-app .stock-saved-rules a { margin-left:auto; }
+.cosmos-app .stock-first-technique { min-width:0;border:0;padding:0;margin:0; }
+.cosmos-app .stock-first-technique legend { font:24px/1.2 "Instrument Serif",Georgia,serif;color:var(--text);padding:0; }
+.cosmos-app .stock-first-technique > div { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px; }
+.cosmos-app .stock-first-technique button { display:grid;gap:8px;min-height:90px;text-align:left;align-content:start;padding:14px; }
+.cosmos-app .stock-first-technique small { font-size:11px;line-height:1.6;color:var(--muted); }
+.cosmos-app .stock-research-grid { display:grid;grid-template-columns:minmax(0,1.4fr) minmax(280px,1fr);gap:24px;align-items:start;border-top:1px solid var(--line);padding-top:16px; }
+.cosmos-app .stock-price-view,.cosmos-app .stock-findings { min-width:0;padding:0; }
+.cosmos-app .stock-price-view .section-heading,.cosmos-app .stock-findings .section-heading { flex-wrap:wrap;gap:8px 16px; }
+.cosmos-app .stock-research-grid h3 { margin:0;font:26px/1.2 "Instrument Serif",Georgia,serif;color:var(--text); }
+.cosmos-app .stock-research-grid .section-heading > span,.cosmos-app .stock-run-status { color:var(--muted);font-size:11px; }
+.cosmos-app .stock-current-price { display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px;padding-block:16px;border-block:1px solid var(--line); }
+.cosmos-app .stock-current-price > div { display:grid;gap:6px; }
+.cosmos-app .stock-current-price span { color:var(--muted);font-size:11px; }
+.cosmos-app .stock-current-price strong { font:26px/1.2 "Instrument Serif",Georgia,serif;color:var(--text);font-variant-numeric:tabular-nums; }
+.cosmos-app .stock-current-price small { color:var(--muted);font-size:11px;line-height:1.7; }
+.cosmos-app .stock-finding { padding-block:18px;border-bottom:1px solid var(--line); }
+.cosmos-app .stock-finding h4 { font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);margin:0 0 12px; }
+.cosmos-app .stock-finding p { font-size:13px;line-height:1.7;margin:8px 0; }
+.cosmos-app .stock-finding :is(p,small,a) { overflow-wrap:anywhere; }
+.cosmos-app .stock-finding small { display:block;color:var(--muted);font-size:11px;line-height:1.7; }
+.cosmos-app .stock-finding article + article { margin-top:14px; }
+.cosmos-app .stock-finding ul { padding-left:18px;margin:12px 0 0; }
+.cosmos-app .stock-finding li + li { margin-top:14px; }
+.cosmos-app .stock-candidate-handoff { margin-top:14px; }
+.cosmos-app .stock-candidate-review { margin-top:12px;padding:18px;border:1px solid var(--line);border-radius:8px;background:var(--surface); }
+.cosmos-app .stock-candidate-review dl { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0; }
+.cosmos-app .stock-candidate-review dt { color:var(--muted);font-size:11px; }
+.cosmos-app .stock-candidate-review dd { color:var(--text);font-size:13px;margin:5px 0 0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere; }
+.cosmos-app .stock-team-notes ol { list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-block:24px; }
+.cosmos-app .stock-team-notes li > div { display:flex;justify-content:space-between;gap:12px; }
+.cosmos-app .stock-team-notes li span { color:var(--muted);font-size:11px; }
+.cosmos-app .stock-team-notes li p { font-size:12px;line-height:1.7; }
+.cosmos-app .stock-team-notes p,.cosmos-app .stock-memory p { overflow-wrap:anywhere; }
+.cosmos-app .stock-workspace-footnote { margin:0;max-width:95ch; }
+.cosmos-app .stock-history-fit { font-size:12px;line-height:1.6;color:var(--muted);overflow-wrap:anywhere; }
+.cosmos-app .stock-history-fit:empty { display:none; }
+.cosmos-app .stock-history-fit strong { color:var(--text); }
+.cosmos-app .stock-history-fit ul { margin:6px 0;padding-left:18px; }
+.cosmos-app .stock-history-fit p { margin:6px 0 0; }
+.cosmos-app .stock-research-workspace .context-note { margin:0 !important;color:var(--muted) !important; }
+.cosmos-app .stock-research-workspace .paper-feedback { margin:0;padding:0;border:0;background:transparent;font-size:12px;line-height:1.6;color:var(--muted); }
+.cosmos-app .stock-research-workspace .market-source { margin-top:8px !important; }
+.cosmos-app .stock-research-workspace :is(button,input,a,summary):focus-visible { outline:2px solid var(--accent);outline-offset:4px; }
+@media(max-width:1000px) { .cosmos-app .stock-research-grid { grid-template-columns:minmax(0,1fr);gap:8px; } }
+@media(max-width:800px) { .cosmos-app .stock-first-technique > div { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:600px) {
+  .cosmos-app[data-view="markets"] .cosmos-main { padding-top:16px; }
+  .cosmos-app[data-view="markets"] .page-heading h1 { font-size:25px; }
+  .cosmos-app .stock-research-workspace { grid-template-columns:minmax(0,1fr);padding:16px 14px;gap:14px; }
+  .cosmos-app .stock-workspace-heading { flex-wrap:wrap;gap:10px; }
+  .cosmos-app .stock-workspace-heading h2 { font-size:21px; }
+  .cosmos-app .stock-workspace-heading .quiet-button { padding:8px 10px;min-height:36px; }
+  .cosmos-app .stock-research-form { grid-template-columns:minmax(0,1fr);justify-content:stretch; }
+  .cosmos-app .stock-research-form .primary-button { width:100%; }
+  .cosmos-app .stock-research-form > p { grid-column:1/-1; }
+  .cosmos-app .stock-symbols,.cosmos-app .stock-saved-rules { grid-column:1/-1; }
+  .cosmos-app .stock-saved-rules { align-items:flex-start;gap:10px 16px; }
+  .cosmos-app .stock-saved-rules a { margin-left:0; }
+  .cosmos-app .stock-team-notes ol { grid-template-columns:minmax(0,1fr); }
+  .cosmos-app .stock-current-price { flex-wrap:wrap; }
+  .cosmos-app .stock-candidate-review dl { grid-template-columns:minmax(0,1fr); }
+}
+@media(max-width:400px) { .cosmos-app .stock-first-technique > div { grid-template-columns:minmax(0,1fr); } }

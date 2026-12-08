@@ -1,0 +1,26 @@
+.cosmos-app .agent-rules-form { display: grid; gap: 14px; padding-top: 12px; min-width: 0; }
+.cosmos-app .agent-rules-form > p { margin: 0; overflow-wrap: anywhere; }
+.cosmos-app .agent-rules-form label { display: grid; gap: 7px; min-width: 0; color: var(--muted); font-size: 12px; }
+.cosmos-app .agent-rules-form input,
+.cosmos-app .agent-rules-form select,
+.cosmos-app .agent-rules-form textarea { width: 100%; min-width: 0; min-height: 46px; padding: 11px 12px; border: 1px solid var(--line); border-radius: 8px; color: var(--text); background: var(--surface); font: inherit; }
+.cosmos-app .agent-rules-form textarea { resize: vertical; }
+.cosmos-app .agent-rules-form :is(input, select, textarea):hover:not(:disabled) { border-color: var(--quiet); }
+.cosmos-app .agent-rules-form :is(input, select, textarea):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.cosmos-app .agent-rules-form :is(input, select, textarea):disabled { opacity: .65; }
+.cosmos-app .agent-rules-form [aria-invalid="true"] { border-color: var(--accent); }
+.cosmos-app .agent-rules-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.cosmos-app .agent-rules-heading h4 { margin: 8px 0 0; font-size: 14px; font-weight: 500; color: var(--text); }
+.cosmos-app .agent-rules-heading span { color: var(--muted); font-size: 12px; }
+.cosmos-app .agent-condition { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 12px; min-width: 0; margin: 0; padding: 14px; border: 1px solid var(--line); border-radius: 9px; }
+.cosmos-app .agent-condition legend { padding: 0 6px; color: var(--text); font-size: 12px; }
+.cosmos-app .agent-condition-remove { align-self: end; min-height: 46px; }
+.cosmos-app .agent-condition p { grid-column: 1 / -1; margin: 0; overflow-wrap: anywhere; }
+.cosmos-app .agent-condition-preview { color: var(--text); font-size: 12px; line-height: 1.6; }
+.cosmos-app .agent-rules-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.cosmos-app .agent-rules-actions button { min-height: 44px; }
+@media (max-width: 380px) {
+  .cosmos-app .agent-condition { grid-template-columns: minmax(0, 1fr); padding: 12px; }
+  .cosmos-app .agent-condition-remove { justify-self: start; }
+  .cosmos-app .agent-rules-actions button { width: 100%; }
+}

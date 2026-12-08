@@ -1,0 +1,544 @@
+{
+  "checked_at_utc": "2026-10-09T11:50:58.050898+00:00",
+  "scope": "Release-specific PyPI known-vulnerability metadata for the recorded local optional research closure; not a transitive lockfile, static analysis or security certification",
+  "source": "https://docs.pypi.org/api/json/#get-a-release",
+  "inventory_sha256": "6a5a63c343b6db08d7a877ce4a7486f71312d1d22688b779a7d082c382399b75",
+  "packages": 59,
+  "checked": 59,
+  "errors": 0,
+  "affected_packages": 0,
+  "yanked_packages": 0,
+  "dependencies": [
+    {
+      "package": "aiohappyeyeballs",
+      "version": "2.7.1",
+      "url": "https://pypi.org/pypi/aiohappyeyeballs/2.7.1/json",
+      "status": "checked",
+      "response_sha256": "90a6fe95d5083b27fa3cb21b46a78cdf84befd72a03001ea3182747e6794b983",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "aiohttp",
+      "version": "3.14.4",
+      "url": "https://pypi.org/pypi/aiohttp/3.14.4/json",
+      "status": "checked",
+      "response_sha256": "2a9e3ce7a4a1c11f598da009258694c012b289ad4e9526edd5f23ea00091feec",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "aiohttp-client-cache",
+      "version": "0.14.3",
+      "url": "https://pypi.org/pypi/aiohttp-client-cache/0.14.3/json",
+      "status": "checked",
+      "response_sha256": "01206968da66528d8f94764a13f37afb41799fe5021cbce9c19c5df0237cd348",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "aiosignal",
+      "version": "1.4.0",
+      "url": "https://pypi.org/pypi/aiosignal/1.4.0/json",
+      "status": "checked",
+      "response_sha256": "443bdf542505c93e62117e868b9984b0c5784d50ab5b40ad0ae36d600b2d75ae",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "aiosqlite",
+      "version": "0.22.1",
+      "url": "https://pypi.org/pypi/aiosqlite/0.22.1/json",
+      "status": "checked",
+      "response_sha256": "93392bfc92c3fe2a1df7c8ca779af90836ec342f30140704a68c0844e55a931f",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "annotated-doc",
+      "version": "0.0.5",
+      "url": "https://pypi.org/pypi/annotated-doc/0.0.5/json",
+      "status": "checked",
+      "response_sha256": "1aab691a5f37dd292e6d93ab53f7da5d839f56ba605345f017022ec75eb643af",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "annotated-types",
+      "version": "0.8.0",
+      "url": "https://pypi.org/pypi/annotated-types/0.8.0/json",
+      "status": "checked",
+      "response_sha256": "a6e8e5b10c8fd2f596bba53e015cd37f6279fb5cec26ce0c5e9968625be4fefa",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "anyio",
+      "version": "4.15.1",
+      "url": "https://pypi.org/pypi/anyio/4.15.1/json",
+      "status": "checked",
+      "response_sha256": "e2ee22fad2fab3e66be503cba9b41945607d3076c9b7aa49b6e2f95ac323efab",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "async-lru",
+      "version": "2.3.0",
+      "url": "https://pypi.org/pypi/async-lru/2.3.0/json",
+      "status": "checked",
+      "response_sha256": "f950c9ec52dc45bc631180f2da8258d90f9597f7809458360629726370257fbd",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "attrs",
+      "version": "26.1.0",
+      "url": "https://pypi.org/pypi/attrs/26.1.0/json",
+      "status": "checked",
+      "response_sha256": "a882bf941fb4a0bb748d0194df544121cc130f5fb15a710ab6b804c17d2899b7",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "certifi",
+      "version": "2026.7.22",
+      "url": "https://pypi.org/pypi/certifi/2026.7.22/json",
+      "status": "checked",
+      "response_sha256": "c6fe912677e373608eab51e324946005998faeb0fa999e6ddada24676e3556d3",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "cffi",
+      "version": "2.1.1",
+      "url": "https://pypi.org/pypi/cffi/2.1.1/json",
+      "status": "checked",
+      "response_sha256": "2255e530e3f80593a354e3d84a29966924d0e10309d1e3a6d50f845ab7d8df66",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "charset-normalizer",
+      "version": "3.5.1",
+      "url": "https://pypi.org/pypi/charset-normalizer/3.5.1/json",
+      "status": "checked",
+      "response_sha256": "d023a4c812bc4478f294dbb8b9c7e5699c62a98ed0516129c22982f983d47f95",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "click",
+      "version": "8.5.0",
+      "url": "https://pypi.org/pypi/click/8.5.0/json",
+      "status": "checked",
+      "response_sha256": "4e36adc9b46f837e10ce801b7a478f9146fefdfb287292b7668fc64b1474e41d",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "cryptography",
+      "version": "50.0.1",
+      "url": "https://pypi.org/pypi/cryptography/50.0.1/json",
+      "status": "checked",
+      "response_sha256": "6173d893ced0fe6e155dcbc85531df981c7412d4bead511f8eeaad0e667f31c9",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "fastapi",
+      "version": "0.142.2",
+      "url": "https://pypi.org/pypi/fastapi/0.142.2/json",
+      "status": "checked",
+      "response_sha256": "c3741694e209bd83dcf4543308d3d3212cec45c4adf38fe9741ef2f5a5e8222c",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "feedparser",
+      "version": "6.0.11",
+      "url": "https://pypi.org/pypi/feedparser/6.0.11/json",
+      "status": "checked",
+      "response_sha256": "1c653a95377aca0ac37f7dd4c3a1a9f015c525645e2b5e4169196e50eaa3cb51",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "frozenlist",
+      "version": "1.8.0",
+      "url": "https://pypi.org/pypi/frozenlist/1.8.0/json",
+      "status": "checked",
+      "response_sha256": "b12a7f8b816bfb2a70f2eb97140890efb08a234ab3b75841b0e89e197effa5ad",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "h11",
+      "version": "0.16.0",
+      "url": "https://pypi.org/pypi/h11/0.16.0/json",
+      "status": "checked",
+      "response_sha256": "97f4efb9cc00826f0408076983adc1a1e48e8f2cabf403aaf250f724e081440d",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "idna",
+      "version": "3.20",
+      "url": "https://pypi.org/pypi/idna/3.20/json",
+      "status": "checked",
+      "response_sha256": "e7cbd26e23ce60f6cb3a151d2adf3b1b087bb8f10ac2d9d6db70fdccbf3bb041",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "importlib_metadata",
+      "version": "9.0.1",
+      "url": "https://pypi.org/pypi/importlib_metadata/9.0.1/json",
+      "status": "checked",
+      "response_sha256": "a2a91441c1aec0b2177c5b0bee15e1ad51944be98d742f500897a356943cc939",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "itsdangerous",
+      "version": "2.2.0",
+      "url": "https://pypi.org/pypi/itsdangerous/2.2.0/json",
+      "status": "checked",
+      "response_sha256": "aa5e5ed36c2160bc41e306cdf8f69429074282ebfa328529de4c979c750344c1",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "lxml",
+      "version": "6.1.3",
+      "url": "https://pypi.org/pypi/lxml/6.1.3/json",
+      "status": "checked",
+      "response_sha256": "1f03dafdc0bd6c308a1e69aff7caef27f6d7c586eadd34e02229703a8541fe61",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "multidict",
+      "version": "6.9.1",
+      "url": "https://pypi.org/pypi/multidict/6.9.1/json",
+      "status": "checked",
+      "response_sha256": "19b3cc3ace93ce2c0c093fe7fa83f6873716773326ce1520438de133b6c13224",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "numpy",
+      "version": "1.26.4",
+      "url": "https://pypi.org/pypi/numpy/1.26.4/json",
+      "status": "checked",
+      "response_sha256": "3d9ccdd5a7a1036b03f41414dcbf3bfa29b2e022a656fe2b61871086f9a0660f",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "openbb-core",
+      "version": "2.0.1",
+      "url": "https://pypi.org/pypi/openbb-core/2.0.1/json",
+      "status": "checked",
+      "response_sha256": "a1744656c60c4b1b3abb3ee66fee007f5f71f0c74ae0db9e505010be4688fea8",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "openbb-nasdaq",
+      "version": "2.0.0",
+      "url": "https://pypi.org/pypi/openbb-nasdaq/2.0.0/json",
+      "status": "checked",
+      "response_sha256": "8241a831bd3b673dad41d6945cc34e103e89d07995b5e40697cb340c2b8dc735",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "openbb-news",
+      "version": "2.0.0",
+      "url": "https://pypi.org/pypi/openbb-news/2.0.0/json",
+      "status": "checked",
+      "response_sha256": "45b5cfd2d0e03dc5b58b157ad13880891432b72673bc8520cbc6edbe7f23efd5",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "opentelemetry-api",
+      "version": "1.45.0",
+      "url": "https://pypi.org/pypi/opentelemetry-api/1.45.0/json",
+      "status": "checked",
+      "response_sha256": "b123eaf1e55d65e518f96a426b4df91a8d2b6e7184927530ea706b2c16e36a65",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "pandas",
+      "version": "2.2.2",
+      "url": "https://pypi.org/pypi/pandas/2.2.2/json",
+      "status": "checked",
+      "response_sha256": "e3c7b2a29410a64df28931bdc34c5b4fe83cd0f71484e37dc8fb4b0753e87854",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "pdfminer.six",
+      "version": "20260107",
+      "url": "https://pypi.org/pypi/pdfminer.six/20260107/json",
+      "status": "checked",
+      "response_sha256": "63b03284ae5c9ed4a548f9cc435c3d8788dcf37cc8f16ca2063875f3df841e37",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "pdfplumber",
+      "version": "0.11.10",
+      "url": "https://pypi.org/pypi/pdfplumber/0.11.10/json",
+      "status": "checked",
+      "response_sha256": "71d86965e0c784b5bbb54bd8786e9a5604dfac07f93122810b82dadc70a9a727",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "pillow",
+      "version": "12.3.0",
+      "url": "https://pypi.org/pypi/pillow/12.3.0/json",
+      "status": "checked",
+      "response_sha256": "63159d6013cf20f98ff9caeb8b0b210b7f5877975587f4265397ffb0fd8c72a0",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "propcache",
+      "version": "0.5.4",
+      "url": "https://pypi.org/pypi/propcache/0.5.4/json",
+      "status": "checked",
+      "response_sha256": "253a90067f5c44ffec37f3f1081934c91fb60edda0dc1e9bdf805edc8cecf693",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "pycparser",
+      "version": "3.0",
+      "url": "https://pypi.org/pypi/pycparser/3.0/json",
+      "status": "checked",
+      "response_sha256": "0bf63b485d42a7e4a3b4eb7232c24bfb3e1e6cbbe47ee803f6b4c3f8b242d669",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "pydantic",
+      "version": "2.13.5",
+      "url": "https://pypi.org/pypi/pydantic/2.13.5/json",
+      "status": "checked",
+      "response_sha256": "27adf1fed0a6b71485bfb0215dff61fa7746f26b75a38f3ac0a5106275fe78fc",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "pydantic_core",
+      "version": "2.46.5",
+      "url": "https://pypi.org/pypi/pydantic_core/2.46.5/json",
+      "status": "checked",
+      "response_sha256": "cf0a2e5e0fc29573f55b44dd79dd6c8f09c844eee60f67818d466ce872591005",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "PyJWT",
+      "version": "2.15.0",
+      "url": "https://pypi.org/pypi/PyJWT/2.15.0/json",
+      "status": "checked",
+      "response_sha256": "d7d239d115c9442eed19860676c23a4132a38a3880d5722da57fe2e0bd80f570",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "pypdfium2",
+      "version": "5.14.0",
+      "url": "https://pypi.org/pypi/pypdfium2/5.14.0/json",
+      "status": "checked",
+      "response_sha256": "d115b3bd9d7fb73a678414e27440f1b855d26b5e430199f74ab7ccef85cde548",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "python-dateutil",
+      "version": "2.9.0",
+      "url": "https://pypi.org/pypi/python-dateutil/2.9.0/json",
+      "status": "checked",
+      "response_sha256": "8cdd6bf9fcc43d769206565d13ff9088a917a922f196241448a763b36f9e18f8",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "python-dotenv",
+      "version": "1.2.2",
+      "url": "https://pypi.org/pypi/python-dotenv/1.2.2/json",
+      "status": "checked",
+      "response_sha256": "55369bf96ade24497fac32db046405f479554069d4661ff2f8b72a174b1c5e01",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "python-multipart",
+      "version": "0.0.32",
+      "url": "https://pypi.org/pypi/python-multipart/0.0.32/json",
+      "status": "checked",
+      "response_sha256": "a031fb02f69ea8125edc9473c7bc8d3876556de8812dcd694d76482631d7fc2b",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "pytz",
+      "version": "2024.1",
+      "url": "https://pypi.org/pypi/pytz/2024.1/json",
+      "status": "checked",
+      "response_sha256": "20b707679bf9b0a6f2f1b1d0b3d32e31efe1702a0e3834290b968344f9fe959e",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "random-user-agent",
+      "version": "1.0.1",
+      "url": "https://pypi.org/pypi/random-user-agent/1.0.1/json",
+      "status": "checked",
+      "response_sha256": "cc4bfae3e936ab0a0f7d5c0eb2b898551e4f8a25e7cf397c65c4bd78d40248b6",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "requests",
+      "version": "2.34.2",
+      "url": "https://pypi.org/pypi/requests/2.34.2/json",
+      "status": "checked",
+      "response_sha256": "8622e50ffd295ed759ec793f2a009172a4ed0204bbc5e948de23111bc3d2aeae",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "ruff",
+      "version": "0.16.10",
+      "url": "https://pypi.org/pypi/ruff/0.16.10/json",
+      "status": "checked",
+      "response_sha256": "e213637986ba1840e0db26cf41367fd5e4bdf0888e0d148ffd8a3b9a2a75a2f0",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "sgmllib3k",
+      "version": "1.0.0",
+      "url": "https://pypi.org/pypi/sgmllib3k/1.0.0/json",
+      "status": "checked",
+      "response_sha256": "e3d11a3fc2065fcf1c57cebe1423e2affafa4a2bb4680e8ee73eb8ed81618b78",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "six",
+      "version": "1.17.0",
+      "url": "https://pypi.org/pypi/six/1.17.0/json",
+      "status": "checked",
+      "response_sha256": "d8de39dd52b73048d81a8fd78022ee2bc72f8b568bcf0d88e5d5069c302b1208",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "starlette",
+      "version": "1.7.0",
+      "url": "https://pypi.org/pypi/starlette/1.7.0/json",
+      "status": "checked",
+      "response_sha256": "3c8a35b55ca178a7db904e8b69b155fd1146e56bd958623642cf533c78491e5c",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "typing-inspection",
+      "version": "0.4.4",
+      "url": "https://pypi.org/pypi/typing-inspection/0.4.4/json",
+      "status": "checked",
+      "response_sha256": "0605416f2f37f2df04e45360cf5ce4ca5eeca6d414bb6ddb1ec5a9893c62ac30",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "typing_extensions",
+      "version": "4.16.0",
+      "url": "https://pypi.org/pypi/typing_extensions/4.16.0/json",
+      "status": "checked",
+      "response_sha256": "2140da00d62dde967f52d0be0ae28444f1d6a3fe603f52c83c23988c32122d5a",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "tzdata",
+      "version": "2026.4",
+      "url": "https://pypi.org/pypi/tzdata/2026.4/json",
+      "status": "checked",
+      "response_sha256": "7150f382a49194486ba23c0af18a9eada655a2c16f7444bb98f1ff815160ac8a",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "url-normalize",
+      "version": "3.0.1",
+      "url": "https://pypi.org/pypi/url-normalize/3.0.1/json",
+      "status": "checked",
+      "response_sha256": "23844a761393a4249c4f7877a2d9d468f6352f4a33bd8f0e5e7feca56d5dfc8d",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "urllib3",
+      "version": "2.8.0",
+      "url": "https://pypi.org/pypi/urllib3/2.8.0/json",
+      "status": "checked",
+      "response_sha256": "5315e7401db3cacccd0c2ce5daf81f752a9cc3614b18c37f2b79930b7159ce2f",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "uuid7",
+      "version": "0.1.0",
+      "url": "https://pypi.org/pypi/uuid7/0.1.0/json",
+      "status": "checked",
+      "response_sha256": "47a6c4a370780b3b34f0a45c43aaae26db77e37672f562ee498557d0b6ef286f",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "uvicorn",
+      "version": "0.54.0",
+      "url": "https://pypi.org/pypi/uvicorn/0.54.0/json",
+      "status": "checked",
+      "response_sha256": "65378bebfff63d5a58ba9b6ff6ff1ae5047721da28e27802e2aafa19fece8444",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "websockets",
+      "version": "17.2",
+      "url": "https://pypi.org/pypi/websockets/17.2/json",
+      "status": "checked",
+      "response_sha256": "d7467a8e1b462e54e60362ae6ae9d2b08ef67b028500672e365039adafa6a786",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "yarl",
+      "version": "1.25.1",
+      "url": "https://pypi.org/pypi/yarl/1.25.1/json",
+      "status": "checked",
+      "response_sha256": "a07cf3b564a15e3be66faacf0c81a23497ebfbf1ec849a3a77b494ba4b60cf0f",
+      "vulnerabilities": [],
+      "yanked": false
+    },
+    {
+      "package": "zipp",
+      "version": "4.1.1",
+      "url": "https://pypi.org/pypi/zipp/4.1.1/json",
+      "status": "checked",
+      "response_sha256": "c614da9079e884aad9dfa8fc6ee66ccc4d077985de3c91b6099948480c289c77",
+      "vulnerabilities": [],
+      "yanked": false
+    }
+  ]
+}

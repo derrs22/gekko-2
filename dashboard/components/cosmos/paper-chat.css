@@ -1,0 +1,12 @@
+.paper-chat .chat-prompts { display: flex; flex-wrap: wrap; gap: .55rem; margin: 1.25rem 0; }
+.paper-chat textarea { width: 100%; resize: vertical; min-height: 90px; }
+.chat-transcript { display: grid; gap: 1.35rem; margin-top: 1.8rem; }
+.chat-exchange { border-top: 1px solid var(--line); padding-top: 1.25rem; overflow-wrap: anywhere; }
+.chat-question { display: grid; gap: .35rem; margin: 0 0 .9rem; }
+.chat-question span, .chat-answer small, .chat-answer time { color: var(--muted); font-size: .78rem; font-weight: 400; }
+.chat-answer { padding-left: 1rem; border-left: 2px solid var(--accent); }
+.chat-answer strong { display: flex; flex-wrap: wrap; gap: .6rem; align-items: baseline; }
+.chat-answer p, .chat-answer li { line-height: 1.65; white-space: pre-wrap; }
+.chat-answer ul { padding-left: 1.15rem; }
+.chat-answer time { display: block; }
+@media (max-width: 520px) { .paper-chat .chat-prompts { display: grid; }.paper-chat .chat-prompts button { text-align: left; }.chat-answer { padding-left: .7rem; } }

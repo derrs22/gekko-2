@@ -1,0 +1,1 @@
+import "./globals.css"; export const metadata={title:"Gekko 2",description:"Your customizable paper research workspace"}; export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>;}

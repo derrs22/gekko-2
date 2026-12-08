@@ -1,0 +1,234 @@
+/* The approved orbital composition. Product controls stay semantic HTML. */
+html:has(.orbital-app[data-motion="off"]) { scroll-behavior:auto; }
+.orbital-app { --orbit-panel:#060c18e8; --orbit-glass:#050b16d9; --warm:#ebbc91; }
+.orbital-app[data-theme="light"] { --orbit-panel:#fbfaffed; --orbit-glass:#ffffffdf; --warm:#85591d; }
+.orbital-app[data-theme="dark"]::before { background:#020711 url('/art/orbital-sky-dark.webp') center / cover no-repeat; }
+.orbital-app[data-theme="light"]::before { background:#fcfcff url('/art/orbital-sky-light.webp') center / cover no-repeat; }
+.orbital-app::after { content:""; position:fixed; inset:0; z-index:1; pointer-events:none; background:linear-gradient(180deg,#02071150,transparent 32%,transparent 80%,#02071175); }
+.orbital-app[data-theme="light"]::after { background:linear-gradient(180deg,#fcfcff65,transparent 40%,#fcfcff55); }
+.orbital-app .cosmos-navigation { position:relative; z-index:20; display:flex; align-items:center; gap:clamp(24px,4vw,70px); min-height:70px; padding:0 32px; border-bottom:1px solid var(--line); background:var(--orbit-glass); backdrop-filter:blur(16px); }
+.orbital-app .orbital-brand { font:32px/1 "Instrument Serif",Georgia,serif; white-space:nowrap; letter-spacing:-.6px; }
+.orbital-app .orbital-brand span { color:var(--muted); }
+.orbital-app .orbital-navigation { display:flex; align-self:stretch; align-items:stretch; gap:clamp(20px,3vw,44px); }
+.orbital-app .orbital-nav-link { display:flex; align-items:center; justify-content:center; position:relative; gap:8px; padding:0 3px; color:var(--muted); font-size:13px; }
+.orbital-app .orbital-nav-link>svg { display:none; }
+.orbital-app .orbital-nav-link:hover,.orbital-app .orbital-nav-link.active { color:var(--text); }
+.orbital-app .orbital-nav-link::after { content:""; position:absolute; bottom:-1px; left:0; right:0; height:2px; background:var(--accent); transform:scaleX(0); transition:transform .25s; }
+.orbital-app .orbital-nav-link.active::after { transform:scaleX(1); box-shadow:0 -2px 16px #99adff55; }
+.orbital-app .orbital-header-actions { margin-left:auto; display:flex; align-items:center; gap:8px; }
+.orbital-app .orbital-mode { display:flex; align-items:center; gap:8px; padding:6px 13px; border:1px solid var(--line); border-radius:30px; font-size:12px; color:var(--muted); white-space:nowrap; }
+.orbital-app .orbital-mode>span { width:7px; height:7px; border:1px solid var(--muted); border-radius:50%; }
+.orbital-app .orbital-mode.needs-refresh>span { background:var(--warm); border-color:var(--warm); }
+.orbital-app .cosmos-skip { left:24px; }
+.orbital-app .cosmos-main { margin:0; padding:34px 40px 0; min-height:calc(100svh - 70px); max-width:none; }
+.orbital-app[data-view="universe"] .cosmos-main { padding:0; min-height:calc(100svh - 70px); }
+.orbital-app[data-view="universe"] .workspace-footer { display:none; }
+.orbital-app .orbital-workspace-meta { display:flex; justify-content:space-between; gap:20px; color:var(--muted); font-size:11px; max-width:1380px; width:100%; margin:0 auto; }
+.orbital-app .page-heading { width:100%; max-width:1380px; margin:24px auto 32px; }
+.orbital-app .operational-content,.orbital-app .strategy-content,.orbital-app .journal-content,.orbital-app .agent-roster { width:100%; max-width:1380px; margin-inline:auto; }
+.orbital-app .operational-content,.orbital-app .strategy-content,.orbital-app .journal-content { background:color-mix(in srgb,var(--space) 72%,transparent); padding:24px; border-radius:0; border:0; }
+.orbital-app .paper-connection { background:var(--orbit-panel); }
+.orbital-app .workspace-footer { width:100%; max-width:1380px; margin:32px auto 0; padding:24px 0; }
+.orbital-app .cosmos-toast { left:50%; }
+.orbital-app .orbital-overview { position:relative; min-height:calc(100svh - 70px); display:flex; flex-direction:column; }
+.orbital-app .orbital-invitation { position:absolute; left:40px; top:28px; z-index:5; pointer-events:none; }
+.orbital-app .orbital-invitation h1 { max-width:300px; font:clamp(34px,3.2vw,48px)/1.06 "Instrument Serif",Georgia,serif; letter-spacing:-.7px; text-shadow:0 2px 22px #020711; }
+.orbital-app .orbital-explore { margin-top:16px; padding:5px 0; min-height:34px; display:flex; align-items:center; gap:10px; background:none; border:0; color:var(--muted); font-size:12px; pointer-events:auto; }
+.orbital-app .orbital-explore:hover { color:var(--text); }
+.orbital-app[data-view="universe"] .orbital-stage { width:100%; height:calc(100svh - 180px); min-height:620px; margin:0; background:none; overflow:hidden; isolation:isolate; }
+.orbital-app[data-view="universe"] .orbital-stage .celestial-agent { position:absolute; display:flex; align-items:center; justify-content:flex-end; flex-direction:column; padding:0; border:0; background:none; border-radius:30%; width:300px; height:300px; transform:translate(-50%,-50%); transition:filter .3s; z-index:3; color:var(--text); }
+.orbital-app[data-view="universe"] .orbital-stage .agent-hawk { left:38%; top:30%; width:clamp(240px,23vw,330px); height:clamp(240px,23vw,330px); }
+.orbital-app[data-view="universe"] .orbital-stage .agent-owl { left:86%; top:27%; width:clamp(180px,16vw,250px); height:clamp(180px,16vw,250px); }
+.orbital-app[data-view="universe"] .orbital-stage .agent-beaver { left:36%; top:calc(100% - clamp(105px,9.5vw,140px) - 26px); width:clamp(210px,19vw,280px); height:clamp(210px,19vw,280px); }
+.orbital-app[data-view="universe"] .orbital-stage .agent-octopus { left:86%; top:calc(100% - clamp(105px,9.5vw,140px) - 26px); width:clamp(210px,19vw,280px); height:clamp(210px,19vw,280px); }
+.orbital-app[data-view="universe"] .orbital-stage .agent-gekko { left:64%; top:50%; width:190px; height:180px; z-index:2; }
+.orbital-app .orbital-stage .agent-portrait { display:block; position:absolute; inset:0 32px 64px; transform:translate(var(--scene-x,0px),var(--scene-y,0px)); transition:filter .4s,scale .65s cubic-bezier(.22,1,.36,1); pointer-events:none; }
+.orbital-app .orbital-stage .agent-gekko .agent-portrait { inset:auto; top:50%; left:50%; width:clamp(360px,37vw,580px); height:clamp(275px,28.8vw,450px); translate:-50% -50%; }
+.orbital-app .constellation-image { background-image:url('/art/orbital-constellations.webp'); background-size:200% 200%; mask-image:none; width:100%; height:100%; }
+.orbital-app .image-hawk { background-position:0 0; }
+.orbital-app .image-owl { background-position:100% 0; clip-path:inset(0 0 0 2.3%); }
+.orbital-app .image-beaver { background-position:0 100%; clip-path:inset(22% 0 0); }
+.orbital-app .image-octopus { background-position:100% 100%; }
+.orbital-app .orbital-stage .constellation-image { opacity:.82; filter:brightness(.92); transition:opacity .4s,filter .4s; }
+.orbital-app[data-theme="light"] .constellation-image { filter:brightness(.52) sepia(.75) saturate(2.3) hue-rotate(183deg); }
+.orbital-app .orbital-stage .is-selected .constellation-image { opacity:1; filter:brightness(1.12) drop-shadow(0 0 8px #9fb6ff35); }
+.orbital-app .orbital-stage .is-selected:not(.agent-gekko) .agent-portrait { scale:1.045; }
+.orbital-app[data-view="universe"] .orbital-stage .celestial-agent:is(:hover,:focus-visible) .constellation-image { opacity:1; filter:brightness(1.22) drop-shadow(0 0 12px #9fb6ff45); scale:1; }
+.orbital-app .orbital-stage .celestial-agent:is(:hover,:focus-visible) .agent-portrait { scale:1.025; }
+.orbital-app[data-theme="light"] .orbital-stage .constellation-image { opacity:.9; filter:brightness(.52) sepia(.75) saturate(2.3) hue-rotate(183deg); }
+.orbital-app[data-theme="light"] .orbital-stage .celestial-agent:is(.is-selected,:hover,:focus-visible) .constellation-image { filter:brightness(.6) sepia(.7) saturate(2.8) hue-rotate(183deg) drop-shadow(0 0 6px #7560b62a); }
+.orbital-app[data-view="universe"] .orbital-stage .agent-gekko .black-hole { width:100%; height:100%; position:static; transform:none; margin:0; }
+.orbital-app .black-hole { position:relative; }
+.orbital-app .singularity-image { position:absolute; inset:0; display:block; background:url('/art/orbital-singularity.webp') center / contain no-repeat; pointer-events:none; }
+.orbital-app .singularity { display:none; }
+.orbital-app:has(.cosmic-weather[data-renderer="three"]) .orbital-stage .singularity-image { visibility:hidden; }
+.orbital-app .flows-mobile { display:none; }
+.orbital-app[data-selected="hawk"] .infall-hawk,.orbital-app[data-selected="owl"] .infall-owl,.orbital-app[data-selected="beaver"] .infall-beaver,.orbital-app[data-selected="octopus"] .infall-octopus { opacity:.9; }
+.orbital-app[data-view="universe"] .orbital-stage .agent-name { position:relative; top:auto; font:clamp(24px,2vw,31px)/1 "Instrument Serif",Georgia,serif; letter-spacing:0; text-transform:none; margin:0; color:var(--text); }
+.orbital-app[data-view="universe"] .orbital-stage .agent-role { position:relative; top:auto; margin:7px 0 0; font-size:11px; color:var(--muted); }
+.orbital-app[data-view="universe"] .orbital-stage .agent-gekko .agent-name { position:absolute; top:calc(50% + clamp(275px,28.8vw,450px) * .36); font:clamp(26px,2vw,32px)/1 "Instrument Serif",Georgia,serif; letter-spacing:0; text-transform:none; }
+.orbital-app[data-view="universe"] .orbital-stage .agent-gekko .agent-role { position:absolute; top:calc(50% + clamp(275px,28.8vw,450px) * .36 + 30px); margin:0; font-size:11px; }
+.orbital-app .orbital-stage .agent-gekko :is(.agent-name,.agent-role) { pointer-events:auto; }
+.orbital-app .agent-gekko .agent-selection-ring { bottom:auto; top:calc(50% + clamp(275px,28.8vw,450px) * .36 + 56px); }
+.orbital-app .agent-selection-ring { width:7px; height:7px; position:absolute; bottom:-16px; left:calc(50% - 3.5px); border-radius:50%; background:var(--accent); opacity:0; transition:opacity .3s; }
+.orbital-app .is-selected .agent-selection-ring { opacity:1; box-shadow:0 0 10px var(--accent); }
+.orbital-app .orbit-instruction { position:absolute; left:40px; bottom:30px; font-size:11px; color:var(--muted); }
+.orbital-app .orbit-track { position:absolute; pointer-events:none; border:1px solid #99adff10; border-radius:50%; transform:rotate(-12deg); }
+.orbital-app .orbit-track-outer { left:23%; top:27%; width:74%; height:47%; }
+.orbital-app .orbit-track-inner { left:40%; top:36%; width:44%; height:28%; border-color:#ebbc9115; }
+.orbital-app[data-theme="light"] .orbit-track { border-color:#5543a315; }
+.orbital-app .scene-flows { opacity:.38; }
+.orbital-app .flow-core-shadow { cx:64%; cy:50%; rx:9%; ry:18%; }
+.orbital-app .orbit-inspector { position:absolute; left:40px; top:196px; z-index:6; width:232px; background:var(--orbit-panel); backdrop-filter:blur(18px); border:1px solid var(--line); border-radius:12px; padding:22px; box-shadow:0 15px 40px #00000025; }
+.orbital-app .inspector-heading { display:flex; align-items:center; gap:16px; }
+.orbital-app .inspector-heading h2 { font:34px/1 "Instrument Serif",Georgia,serif; }
+.orbital-app .inspector-heading p { font-size:12px; color:var(--muted); margin-top:8px; }
+.orbital-app .inspector-symbol { color:var(--accent); }
+.orbital-app .inspector-engine { display:flex; align-items:center; width:100%; gap:12px; background:none; color:var(--text); border:0; border-block:1px solid var(--line); min-height:56px; margin:22px 0 0; }
+.orbital-app .inspector-engine>svg:last-child { margin-left:auto; color:var(--muted); }
+.orbital-app .inspector-task { color:var(--muted); font-size:12px; margin:19px 0 18px; }
+.orbital-app .inspector-open { width:100%; min-height:42px; border-radius:7px; background:#92a8ff; color:#071022; font-weight:500; display:flex; align-items:center; justify-content:space-between; padding:10px 14px; }
+.orbital-app[data-theme="light"] .inspector-open { background:#5745a6; color:#fff; }
+.orbital-app .inspector-work { display:block; margin:10px auto 0; padding:5px; min-height:34px; border:0; background:none; color:var(--text); font-size:12px; }
+.orbital-app .inspector-work:hover { color:var(--accent); }
+.orbital-app .inspector-context { display:block; text-align:center; color:var(--muted); font-size:10px; margin-top:8px; }
+.orbital-app .orbital-deck { position:relative; z-index:6; display:flex; align-items:center; gap:22px; margin:0 28px 22px; padding:14px 20px; min-height:76px; border:1px solid var(--line); border-radius:12px; background:var(--orbit-glass); backdrop-filter:blur(20px); }
+.orbital-app .orbital-deck button { display:flex; align-items:center; gap:12px; border:0; background:none; color:var(--text); min-height:44px; }
+.orbital-app .deck-desk { font-size:14px; text-align:left; }
+.orbital-app .deck-desk small { display:block; font-size:10px; color:var(--muted); margin-top:3px; }
+.orbital-app .deck-approval { padding-inline:22px; border-inline:1px solid var(--line) !important; font-size:12px; color:var(--warm) !important; }
+.orbital-app .approval-beacon { width:8px; height:8px; border-radius:50%; background:var(--warm); box-shadow:0 0 12px #ebbc9135; }
+.orbital-app .deck-order-state { color:var(--muted); font-size:12px; }
+.orbital-app .orbital-deck .deck-next { margin-left:auto; gap:18px; justify-content:space-between; border:1px solid #99adff70; border-radius:7px; background:#99adff12; padding:10px 15px; font-size:12px; max-width:290px; text-align:left; }
+.orbital-app .orbital-deck .deck-next:hover { background:#99adff25; }
+.orbital-app .deck-motion { padding-left:22px; border-left:1px solid var(--line) !important; color:var(--muted) !important; font-size:12px; }
+.orbital-app .motion-track { width:28px; height:16px; border-radius:9px; background:var(--quiet); padding:3px; }
+.orbital-app .motion-track>span { display:block; width:10px; height:10px; border-radius:50%; background:var(--space); transition:transform .2s; }
+.orbital-app .deck-motion[aria-checked="true"] .motion-track { background:var(--accent); }
+.orbital-app .deck-motion[aria-checked="true"] .motion-track>span { transform:translateX(12px); }
+.orbital-app[data-theme="light"] .orbital-invitation h1 { text-shadow:none; }
+.orbital-app .roster-art .constellation-image { width:110px; height:110px; }
+.orbital-app .dialog-agent-art .constellation-image { width:220px; height:220px; }
+.orbital-app .cosmos-dialog { border:1px solid var(--line); box-shadow:0 28px 100px #00000060; background:var(--dialog); }
+.orbital-app .cosmos-dialog::backdrop { background:#0207119e; backdrop-filter:blur(9px); }
+.orbital-app[data-theme="light"] .cosmos-dialog::backdrop { background:#39304f48; }
+.orbital-app[data-motion="on"] .orbital-invitation { animation:observatory-arrive .85s cubic-bezier(.22,1,.36,1) both; }
+.orbital-app[data-motion="on"] .orbit-inspector { animation:observatory-arrive .85s .15s cubic-bezier(.22,1,.36,1) both; }
+.orbital-app[data-motion="on"] .orbital-deck { animation:observatory-arrive .85s .25s cubic-bezier(.22,1,.36,1) both; }
+.orbital-app[data-motion="on"]:has(.cosmos-dialog[open]) .constellation-image,.orbital-app[data-motion="on"]:has(.cosmos-dialog[open]) .flow-signal { animation-play-state:paused; }
+@keyframes observatory-arrive { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+@media(min-width:1600px) { .orbital-app .orbit-inspector { width:260px; } }
+@media(min-width:701px) and (max-width:1100px) {
+  .orbital-app .cosmos-navigation { padding-inline:24px; gap:26px; }
+  .orbital-app .orbital-navigation { gap:22px; }
+  .orbital-app .orbital-header-actions>.icon-button:last-child { display:none; }
+  .orbital-app .orbital-mode { font-size:10px; }
+  .orbital-app .orbit-inspector { position:relative; left:auto; top:auto; width:auto; margin:0 24px 20px; padding:20px; display:grid; grid-template-columns:1fr 150px 200px; gap:10px 24px; align-items:center; }
+  .orbital-app .inspector-engine { margin:0; border-block:0; border-inline:1px solid var(--line); padding:0 16px; }
+  .orbital-app .inspector-task { grid-column:1; margin:0; }
+  .orbital-app .inspector-open { grid-column:3; grid-row:1 / 3; }
+  .orbital-app .inspector-work { grid-column:2; margin:0; }
+  .orbital-app .inspector-context { grid-column:1 / -1; text-align:left; margin:0; }
+  .orbital-app .orbital-invitation { position:relative; top:auto; left:auto; margin:24px 24px 0; }
+  .orbital-app .orbital-invitation h1 { max-width:none; font-size:42px; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-hawk { left:25%; top:30%; width:260px; height:260px; scale:1; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-owl { left:78%; width:210px; height:210px; scale:1; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-beaver { left:25%; top:calc(100% - 135px); width:220px; height:220px; scale:1; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-octopus { left:78%; top:calc(100% - 135px); width:220px; height:220px; scale:1; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-gekko { left:52%; top:53%; width:160px; height:150px; scale:1; }
+  .orbital-app .orbital-stage .agent-gekko .agent-portrait { width:350px; height:272px; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-gekko .agent-name { top:174px; font-size:28px; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-gekko .agent-role { top:206px; }
+  .orbital-app .agent-gekko .agent-selection-ring { top:230px; }
+  .orbital-app .flow-core-shadow { cx:52%; cy:53%; rx:11%; ry:15%; }
+  .orbital-app .scene-flows { display:none; }
+  .orbital-app .orbital-deck { gap:14px; padding:12px 16px; margin-inline:20px; }
+  .orbital-app .deck-approval { padding-inline:14px; }
+  .orbital-app .deck-order-state { display:none; }
+  .orbital-app .deck-motion { padding-left:12px; }
+}
+@media(min-width:701px) and (max-width:850px) {
+  .orbital-app .cosmos-navigation { padding-inline:16px; gap:16px; }
+  .orbital-app .orbital-brand { font-size:28px; }
+  .orbital-app .orbital-navigation { gap:12px; }
+  .orbital-app .orbital-nav-link { font-size:12px; padding-inline:1px; }
+  .orbital-app .orbital-header-actions { gap:4px; }
+  .orbital-app .orbital-mode { padding-inline:9px; font-size:9px; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-hawk { width:clamp(210px,30vw,240px); height:clamp(210px,30vw,240px); }
+}
+@media(max-width:700px) {
+  .orbital-app .cosmos-navigation { min-height:62px; padding:0 20px; justify-content:space-between; gap:10px; backdrop-filter:none; }
+  .orbital-app .orbital-brand { font-size:29px; }
+  .orbital-app .orbital-header-actions { gap:3px; }
+  .orbital-app .orbital-header-actions>.icon-button:last-child { display:none; }
+  .orbital-app .orbital-mode { font-size:10px; padding:6px 10px; }
+  html:has(.orbital-app) { scroll-padding-bottom:calc(86px + env(safe-area-inset-bottom)); }
+  .orbital-app .orbital-navigation { position:fixed; bottom:0; inset-inline:0; z-index:40; min-height:64px; padding:5px 10px calc(5px + env(safe-area-inset-bottom)); justify-content:space-around; gap:0; background:var(--orbit-panel); border-top:1px solid var(--line); backdrop-filter:blur(20px); }
+  .orbital-app .orbital-nav-link { flex:1; flex-direction:column; gap:5px; min-width:0; min-height:48px; font-size:9px; padding:3px; }
+  .orbital-app .orbital-nav-link>svg { display:block; }
+  .orbital-app .orbital-nav-link::after { top:0; bottom:auto; inset-inline:14px; }
+  .orbital-app .cosmos-main { min-height:calc(100svh - 62px); padding:24px 20px calc(86px + env(safe-area-inset-bottom)); }
+  .orbital-app[data-view="universe"] .cosmos-main { padding:0 0 calc(82px + env(safe-area-inset-bottom)); min-height:calc(100svh - 62px); }
+  .orbital-app .page-heading { margin-top:18px; margin-bottom:24px; }
+  .orbital-app .page-heading h1 { font-size:38px; }
+  .orbital-app .operational-content,.orbital-app .strategy-content,.orbital-app .journal-content { padding:15px; }
+  .orbital-app .orbital-overview { min-height:0; }
+  .orbital-app .orbital-invitation { position:relative; left:auto; top:auto; margin:24px 24px 0; }
+  .orbital-app .orbital-invitation h1 { max-width:280px; font-size:40px; line-height:1.02; }
+  .orbital-app .orbital-explore { margin-top:10px; font-size:11px; }
+  .orbital-app[data-view="universe"] .orbital-stage { height:430px; min-height:430px; margin:-12px 0 0; }
+  .orbital-app[data-view="universe"] .orbital-stage .celestial-agent { width:150px; height:150px; scale:1; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-hawk { left:23%; top:19%; width:144px; height:144px; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-owl { left:77%; top:19%; width:144px; height:144px; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-beaver { left:23%; top:calc(100% - 90px); width:144px; height:144px; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-octopus { left:77%; top:calc(100% - 90px); width:144px; height:144px; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-gekko { left:50%; top:50%; width:144px; height:90px; }
+  .orbital-app .orbital-stage .agent-portrait { inset:0 28px 56px; }
+  .orbital-app .orbital-stage .agent-gekko .agent-portrait { inset:auto; width:240px; height:185px; top:50%; left:50%; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-name { font-size:24px; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-role { font-size:10px; margin-top:5px; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-gekko .agent-name { top:112px; font-size:25px; }
+  .orbital-app[data-view="universe"] .orbital-stage .agent-gekko .agent-role { top:141px; font-size:10px; margin:0; }
+  .orbital-app .orbital-stage .agent-gekko .agent-selection-ring { top:165px; bottom:auto; }
+  .orbital-app .orbital-stage .agent-selection-ring { bottom:-12px; width:5px; height:5px; }
+  .orbital-app .orbit-track-outer { left:4%; top:27%; width:92%; height:50%; }
+  .orbital-app .orbit-track-inner { left:16%; top:41%; width:68%; height:22%; }
+  .orbital-app .orbit-instruction { display:none; }
+  .orbital-app .scene-flows { opacity:.2; }
+  .orbital-app .flows-desktop { display:none; }
+  .orbital-app .flows-mobile { display:block; }
+  .orbital-app .flow-core-shadow { cx:50%; cy:50%; rx:15%; ry:14%; }
+  .orbital-app .orbit-inspector { position:relative; left:auto; top:auto; width:auto; margin:0 20px 18px; padding:18px; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:12px 16px; align-items:center; }
+  .orbital-app .inspector-heading { gap:12px; }
+  .orbital-app .inspector-heading h2 { font-size:30px; }
+  .orbital-app .inspector-heading p { font-size:11px; margin-top:5px; }
+  .orbital-app .inspector-engine { width:auto; margin:0; border:1px solid var(--line); padding:6px 10px; border-radius:7px; font-size:11px; min-height:40px; }
+  .orbital-app .inspector-task { margin:0; font-size:11px; }
+  .orbital-app .inspector-open { grid-column:2; grid-row:2 / 4; font-size:12px; min-width:120px; }
+  .orbital-app .inspector-work { margin:0; padding:0; text-align:left; justify-self:start; font-size:11px; min-height:30px; }
+  .orbital-app .inspector-context { grid-column:1/-1; text-align:left; margin:0; font-size:10px; }
+  .orbital-app .orbital-deck { margin:0 20px; padding:16px; display:grid; grid-template-columns:1fr auto; gap:12px; }
+  .orbital-app .deck-desk { font-size:13px; }
+  .orbital-app .deck-approval { border:0 !important; padding:0; justify-content:flex-end; font-size:10px; gap:7px !important; }
+  .orbital-app .deck-order-state { font-size:11px; }
+  .orbital-app .orbital-deck .deck-next { grid-column:1/-1; grid-row:3; width:100%; max-width:none; margin:0; font-size:12px; }
+  .orbital-app .deck-motion { border:0 !important; padding:0; justify-content:flex-end; font-size:11px; }
+  .orbital-app .cosmos-dialog { max-width:calc(100vw - 24px); max-height:calc(100svh - 24px); }
+  .orbital-app .dialog-agent-art .constellation-image { width:190px; height:190px; }
+  .orbital-app .roster-art .constellation-image { width:90px; height:90px; }
+}
+@media(max-width:360px) {
+  .orbital-app .orbital-invitation h1 { font-size:36px; }
+  .orbital-app .orbital-header-actions { gap:0; }
+  .orbital-app .orbital-stage .celestial-agent { max-width:140px; }
+  .orbital-app .orbital-stage .agent-gekko { max-width:210px; }
+  .orbital-app[data-view="universe"] .orbital-stage :is(.agent-hawk,.agent-beaver) { left:25%; }
+  .orbital-app[data-view="universe"] .orbital-stage :is(.agent-owl,.agent-octopus) { left:75%; }
+  .orbital-app .orbit-inspector,.orbital-app .orbital-deck { margin-inline:12px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .orbital-app *, .orbital-app *::before, .orbital-app *::after { animation:none !important; scroll-behavior:auto !important; transition:none !important; }
+  .orbital-app .orbital-stage .agent-portrait { transform:none; }
+}
+.orbital-app[data-motion="off"] *, .orbital-app[data-motion="off"] *::before, .orbital-app[data-motion="off"] *::after { animation:none !important; }
+.orbital-app[data-motion="off"] .orbital-stage .agent-portrait { transform:none; }

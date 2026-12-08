@@ -1,0 +1,134 @@
+{
+  "checkedAtUtc": "2026-10-13T07:29:55.079205+00:00",
+  "localDate": "2026-10-13",
+  "timezone": "Asia/Kuala_Lumpur",
+  "scope": "Fresh credential-free public npm installation in an isolated source copy. Development and runtime audit; lint, types, tests and public export. No provider/model requests.",
+  "lockfileSha256": "ccbad428d32ae84cddfc32635708d5646850bb4a483a2b7954952b7d8c6bf8fd",
+  "publishedAudit": {
+    "file": "DEPENDENCY_AUDIT.json",
+    "sha256": "04133dfd5d17640fcc566de47e432785604c8fe08a7b30e640703004dc1db7ec"
+  },
+  "runtimeAudit": {
+    "file": "DEPENDENCY_RUNTIME_AUDIT_20261013.json",
+    "sha256": "04133dfd5d17640fcc566de47e432785604c8fe08a7b30e640703004dc1db7ec"
+  },
+  "audits": {
+    "complete": {
+      "exitCode": 0,
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      }
+    },
+    "runtime": {
+      "exitCode": 0,
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      }
+    }
+  },
+  "runtimeMetadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 109,
+      "dev": 313,
+      "optional": 38,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 459
+    }
+  },
+  "removedPackages": [
+    "braces",
+    "micromatch",
+    "fast-glob",
+    "chokidar",
+    "tailwindcss",
+    "eslint-config-next",
+    "@next/eslint-plugin-next"
+  ],
+  "checks": {
+    "frontendTests": 68,
+    "lintExitCode": 0,
+    "typesExitCode": 0,
+    "productionExportExitCode": 0,
+    "activeLintRules": 62,
+    "lintPolicyFile": "dashboard/tests/lint-policy.json",
+    "lintPolicySha256": "053b96f269b98543738c7bfda495ed062fb3df501bba2a30c5a75593a3e47e4a",
+    "cssParity": {
+      "sameDeclarationOrder": true,
+      "cssSemanticSha256": "3144c7ca21cad2206493b5f25bf82b0555785b571039e9d36dc3dc7012c8ec54",
+      "nodes": 509
+    },
+    "localLogHashes": {
+      "frontend-tests.txt": "598e0c26edf451611775c903f89547a2c506a0b5e78d9aa07c0ed3e6b7496676",
+      "lint.txt": "49a350b95777831ba22366b42c2b59f9dab5b56ade36d88ddc4cd48fd437d600",
+      "types.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build.txt": "20ba33ec4e503dccb6b693a0445e39b94f96d56ca2a2496182a2eacdad4a06d5",
+      "css-parity.txt": "eb6e70779e66e56dd7fe83245909783a1fd52336266fbf1f07e5aa5613f0db49",
+      "backend-tests.txt": "98a18dcee58451adabd64bc2bfd9d92ef403d652c7ce035d6414cb04ccfe4c37"
+    },
+    "supportedBackendTests": 434,
+    "backendTestNote": "SDK-free test tools reused on this Windows host; 434 pass. Plugin autoload was disabled and produced one known unused asyncio configuration warning; this is not an independent installation.",
+    "staticExportHttp": {
+      "servedExportResources": 20,
+      "resources": [
+        "/_next/static/chunks/4bd1b696-92152b0f5947070d.js",
+        "/_next/static/chunks/794-33d2f6e58c10cc62.js",
+        "/_next/static/chunks/app/page-18c15b46252ca256.js",
+        "/_next/static/chunks/main-app-da2eeac693b4131f.js",
+        "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+        "/_next/static/chunks/webpack-b91f8569590eeed9.js",
+        "/_next/static/css/0b9869cb236ebf12.css",
+        "/_next/static/css/bf8c896e60da98a6.css",
+        "/_next/static/css/f6755b176169468b.css",
+        "/art/astra-constellations-v2.webp",
+        "/art/astra-sky-light-v1.webp",
+        "/art/astra-sky-v2.webp",
+        "/art/orbital-constellations.webp",
+        "/art/orbital-singularity.webp",
+        "/art/orbital-sky-dark.webp",
+        "/art/orbital-sky-light.webp",
+        "/fonts/instrument-sans-italic.ttf",
+        "/fonts/instrument-sans.ttf",
+        "/fonts/instrument-serif-italic.ttf",
+        "/fonts/instrument-serif.ttf"
+      ],
+      "projectFileRejected": true,
+      "cacheControl": "no-store",
+      "renderedBrowserAcceptance": false
+    }
+  },
+  "noticeInventory": {
+    "installed": 426,
+    "withNotices": 420,
+    "missing": [
+      "@humanfs/types 0.15.0",
+      "@types/json5 0.0.29",
+      "client-only 0.0.1",
+      "language-subtag-registry 0.3.23",
+      "language-tags 1.0.9",
+      "natural-compare 1.4.0"
+    ]
+  },
+  "releaseGateResolved": true,
+  "releaseApproved": false,
+  "browserCheck": "Unavailable in this session; no browser surfaces connected. CSS declarations/order and artwork/component bytes are preserved; historical rendered acceptance remains separate.",
+  "conclusion": "Affected dependency chain removed, with the exact Next 16.3.8 rules retained as a licensed local adaptation and the existing generated Tailwind CSS preserved. No audit ignore, package alias or lint downgrade."
+}

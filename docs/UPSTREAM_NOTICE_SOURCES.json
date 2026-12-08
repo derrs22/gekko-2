@@ -1,0 +1,982 @@
+{
+  "scope": "Exact-version reviewed upstream license supplement. Original package omissions remain distinguishable; this is not redistribution clearance.",
+  "records": [
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/ai",
+      "version": "2.16.0",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fai/2.16.0",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/analytics",
+      "version": "0.10.25",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fanalytics/0.10.25",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/analytics-compat",
+      "version": "0.2.31",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fanalytics-compat/0.2.31",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/analytics-types",
+      "version": "0.8.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fanalytics-types/0.8.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/app",
+      "version": "0.16.2",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fapp/0.16.2",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/app-check",
+      "version": "0.13.1",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fapp-check/0.13.1",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/app-check-compat",
+      "version": "0.4.7",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fapp-check-compat/0.4.7",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/app-check-interop-types",
+      "version": "0.3.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fapp-check-interop-types/0.3.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/app-check-types",
+      "version": "0.5.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fapp-check-types/0.5.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/app-compat",
+      "version": "0.5.18",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fapp-compat/0.5.18",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/app-types",
+      "version": "0.9.6",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fapp-types/0.9.6",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/auth",
+      "version": "1.13.6",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fauth/1.13.6",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/auth-compat",
+      "version": "0.6.11",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fauth-compat/0.6.11",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/auth-interop-types",
+      "version": "0.2.6",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fauth-interop-types/0.2.6",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/auth-types",
+      "version": "0.13.2",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fauth-types/0.13.2",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/component",
+      "version": "0.7.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fcomponent/0.7.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/data-connect",
+      "version": "0.7.4",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fdata-connect/0.7.4",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/database",
+      "version": "1.1.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fdatabase/1.1.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/database-compat",
+      "version": "2.1.7",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fdatabase-compat/2.1.7",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/database-types",
+      "version": "1.0.22",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fdatabase-types/1.0.22",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/firestore",
+      "version": "4.17.2",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Ffirestore/4.17.2",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/firestore-compat",
+      "version": "0.4.14",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Ffirestore-compat/0.4.14",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/firestore-types",
+      "version": "3.0.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Ffirestore-types/3.0.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/functions",
+      "version": "0.14.0",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Ffunctions/0.14.0",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/functions-compat",
+      "version": "0.5.0",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Ffunctions-compat/0.5.0",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/functions-types",
+      "version": "0.6.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Ffunctions-types/0.6.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/installations",
+      "version": "0.6.24",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Finstallations/0.6.24",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/installations-compat",
+      "version": "0.2.24",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Finstallations-compat/0.2.24",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/installations-types",
+      "version": "0.5.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Finstallations-types/0.5.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/logger",
+      "version": "0.5.2",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Flogger/0.5.2",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/messaging",
+      "version": "0.13.3",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fmessaging/0.13.3",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/messaging-compat",
+      "version": "0.2.30",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fmessaging-compat/0.2.30",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/messaging-interop-types",
+      "version": "0.2.6",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fmessaging-interop-types/0.2.6",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/performance",
+      "version": "0.7.14",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fperformance/0.7.14",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/performance-compat",
+      "version": "0.2.27",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fperformance-compat/0.2.27",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/performance-types",
+      "version": "0.2.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fperformance-types/0.2.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/remote-config",
+      "version": "0.9.2",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fremote-config/0.9.2",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/remote-config-compat",
+      "version": "0.2.29",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fremote-config-compat/0.2.29",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/remote-config-types",
+      "version": "0.5.2",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fremote-config-types/0.5.2",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/storage",
+      "version": "0.14.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fstorage/0.14.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/storage-compat",
+      "version": "0.4.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fstorage-compat/0.4.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/storage-types",
+      "version": "0.8.5",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fstorage-types/0.8.5",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/util",
+      "version": "1.15.3",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Futil/1.15.3",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@firebase/webchannel-wrapper",
+      "version": "1.0.7",
+      "metadata_url": "https://registry.npmjs.org/%40firebase%2Fwebchannel-wrapper/1.0.7",
+      "revision": "6cde0c0230b4c1da01d4a058333daa7663322fd1",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/6cde0c0230b4c1da01d4a058333daa7663322fd1/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@next/env",
+      "version": "16.3.8",
+      "metadata_url": "https://registry.npmjs.org/%40next%2Fenv/16.3.8",
+      "revision": "v16.3.8",
+      "verification": "exact upstream release tag",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/nextjs-LICENSE.txt",
+          "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+          "url": "https://raw.githubusercontent.com/vercel/next.js/v16.3.8/license.md"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@next/eslint-plugin-next",
+      "version": "16.3.8",
+      "metadata_url": "https://registry.npmjs.org/%40next%2Feslint-plugin-next/16.3.8",
+      "revision": "v16.3.8",
+      "verification": "exact upstream release tag",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/nextjs-LICENSE.txt",
+          "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+          "url": "https://raw.githubusercontent.com/vercel/next.js/v16.3.8/license.md"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@next/swc-win32-x64-msvc",
+      "version": "16.3.8",
+      "metadata_url": "https://registry.npmjs.org/%40next%2Fswc-win32-x64-msvc/16.3.8",
+      "revision": "v16.3.8",
+      "verification": "exact upstream release tag",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/nextjs-LICENSE.txt",
+          "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+          "url": "https://raw.githubusercontent.com/vercel/next.js/v16.3.8/license.md"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@unrs/resolver-binding-win32-x64-msvc",
+      "version": "1.12.2",
+      "metadata_url": "https://registry.npmjs.org/%40unrs%2Fresolver-binding-win32-x64-msvc/1.12.2",
+      "revision": "ccb26d205e2938b16069c64a28996b48ee97ff94",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/unrs-resolver-LICENSE.txt",
+          "sha256": "a9e35996693bd619302922c731fa2f620ad12d5f50b19a37c8a3e0e078c9bd2f",
+          "url": "https://raw.githubusercontent.com/unrs/unrs-resolver/ccb26d205e2938b16069c64a28996b48ee97ff94/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "eslint-config-next",
+      "version": "16.3.8",
+      "metadata_url": "https://registry.npmjs.org/eslint-config-next/16.3.8",
+      "revision": "v16.3.8",
+      "verification": "exact upstream release tag",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/nextjs-LICENSE.txt",
+          "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+          "url": "https://raw.githubusercontent.com/vercel/next.js/v16.3.8/license.md"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "firebase",
+      "version": "12.19.0",
+      "metadata_url": "https://registry.npmjs.org/firebase/12.19.0",
+      "revision": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/firebase-js-sdk-LICENSE.txt",
+          "sha256": "065e45b5674f9bf76670496e5472611b3fbd87fbeaf99336725430a9909cb687",
+          "url": "https://raw.githubusercontent.com/firebase/firebase-js-sdk/9045b759b70e9d19b8cf007d69d988893d845a1e/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "undici-types",
+      "version": "5.26.5",
+      "metadata_url": "https://registry.npmjs.org/undici-types/5.26.5",
+      "revision": "9197790ae0d015b40b75fd0c5cdb7420704b5272",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/undici-LICENSE.txt",
+          "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27",
+          "url": "https://raw.githubusercontent.com/nodejs/undici/9197790ae0d015b40b75fd0c5cdb7420704b5272/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "unrs-resolver",
+      "version": "1.12.2",
+      "metadata_url": "https://registry.npmjs.org/unrs-resolver/1.12.2",
+      "revision": "ccb26d205e2938b16069c64a28996b48ee97ff94",
+      "verification": "npm published gitHead",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/unrs-resolver-LICENSE.txt",
+          "sha256": "a9e35996693bd619302922c731fa2f620ad12d5f50b19a37c8a3e0e078c9bd2f",
+          "url": "https://raw.githubusercontent.com/unrs/unrs-resolver/ccb26d205e2938b16069c64a28996b48ee97ff94/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "openbb-core",
+      "version": "2.0.1",
+      "metadata_url": "https://pypi.org/project/openbb-core/2.0.1/",
+      "provenance_url": "https://pypi.org/integrity/openbb-core/2.0.1/openbb_core-2.0.1.tar.gz/provenance",
+      "artifact_sha256": "c656d3c4bb86a689e5f07a295988ad787225707be3552cbb622b4ecef7da0dc8",
+      "revision": "24f12bf133eb8fa97a192fd60ec57afdab06dc8a",
+      "verification": "PyPI published commit; source archive checksum verified; no independent Sigstore verification",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/openbb-LICENSE.txt",
+          "sha256": "2c40e795cd5d3179d45c57b534e953e3fa2f1fb499602e2b314f57aeec813885",
+          "url": "https://raw.githubusercontent.com/OpenBB-finance/OpenBB/24f12bf133eb8fa97a192fd60ec57afdab06dc8a/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "openbb-nasdaq",
+      "version": "2.0.0",
+      "metadata_url": "https://pypi.org/project/openbb-nasdaq/2.0.0/",
+      "provenance_url": "https://pypi.org/integrity/openbb-nasdaq/2.0.0/openbb_nasdaq-2.0.0.tar.gz/provenance",
+      "artifact_sha256": "12dd74b79df4af4df9406677c8994e5b70629ba5d26140c214feb3fcf8542807",
+      "revision": "46c3f8e77b6297d881dd1d8966f8a2b3f115bea2",
+      "verification": "PyPI published commit; source archive checksum verified; no independent Sigstore verification",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/openbb-LICENSE.txt",
+          "sha256": "2c40e795cd5d3179d45c57b534e953e3fa2f1fb499602e2b314f57aeec813885",
+          "url": "https://raw.githubusercontent.com/OpenBB-finance/OpenBB/46c3f8e77b6297d881dd1d8966f8a2b3f115bea2/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "openbb-news",
+      "version": "2.0.0",
+      "metadata_url": "https://pypi.org/project/openbb-news/2.0.0/",
+      "provenance_url": "https://pypi.org/integrity/openbb-news/2.0.0/openbb_news-2.0.0.tar.gz/provenance",
+      "artifact_sha256": "0319fe381f5a5da32760d07123e1a5e95a1a5d1bbe64944ff1c8b6b0189c6ab3",
+      "revision": "4ccbb18ea24f46ae6b1670f5050c2e033e7cf822",
+      "verification": "PyPI published commit; source archive checksum verified; no independent Sigstore verification",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/openbb-LICENSE.txt",
+          "sha256": "2c40e795cd5d3179d45c57b534e953e3fa2f1fb499602e2b314f57aeec813885",
+          "url": "https://raw.githubusercontent.com/OpenBB-finance/OpenBB/4ccbb18ea24f46ae6b1670f5050c2e033e7cf822/LICENSE"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "fancy-canvas",
+      "version": "2.1.0",
+      "metadata_url": "https://registry.npmjs.org/fancy-canvas/2.1.0",
+      "artifact_sha256": "cf223308dce249ad87fd9a6114054c1302b3ef9cd2104968a94a27c56b92c7e2",
+      "revision": "7ece7601f05b624496f485cee65789ad691427df",
+      "verification": "official 2.1.0 tag resolves to this commit; package metadata matches source template; build rule takes version from release tag; npm integrity verified; no reproducible binary build claimed",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/fancy-canvas-LICENSE.txt",
+          "sha256": "52d2ba0c8f8f4532bd524358d679693ff3dd9e40c56fe0c0c63061ed0733aa18",
+          "url": "https://raw.githubusercontent.com/tradingview/fancy-canvas/7ece7601f05b624496f485cee65789ad691427df/LICENSE"
+        }
+      ],
+      "source_evidence": {
+        "revision": "7ece7601f05b624496f485cee65789ad691427df",
+        "tag": "2.1.0",
+        "publishedMetadataMatchesSource": [
+          "name",
+          "author",
+          "description",
+          "keywords",
+          "license",
+          "type",
+          "module",
+          "exports"
+        ],
+        "versionFromTagBuildRule": true,
+        "reproducibleBinaryBuildClaimed": false
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "package": "keyv",
+      "version": "4.5.4",
+      "metadata_url": "https://registry.npmjs.org/keyv/4.5.4",
+      "artifact_sha256": "eb26f1c561e57af4a4365e6b54f5f3e745e3963747a93845af1f000a747b6098",
+      "revision": "78b247b5b7a8c9b12154fbfae4295d6fb29158cf",
+      "verification": "source package version 4.5.4; published src/index.js, src/index.d.ts and README.md are byte identical; preceding 4.5.4 commit has identical LICENSE; npm integrity verified",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/keyv-LICENSE.txt",
+          "sha256": "1f7dca26d2d328c3dbb9b6fe3b15ec3cda08ffe2288e47b73d617454b256f959",
+          "url": "https://raw.githubusercontent.com/jaredwray/keyv/78b247b5b7a8c9b12154fbfae4295d6fb29158cf/LICENSE"
+        }
+      ],
+      "source_evidence": {
+        "revision": "78b247b5b7a8c9b12154fbfae4295d6fb29158cf",
+        "exactPublishedFiles": [
+          "src/index.js",
+          "src/index.d.ts",
+          "README.md"
+        ],
+        "precedingCommit": "e4d608eccdfc094b80f6e9545c5307ee0810af72",
+        "precedingVersion": "4.5.4",
+        "precedingLicenseIdentical": true
+      }
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "random-user-agent",
+      "version": "1.0.1",
+      "metadata_url": "https://pypi.org/pypi/random-user-agent/1.0.1/json",
+      "artifact_sha256": "8f8ca26ec8cb1d24ad1758d8b8f700d154064d641dbe9a255cfec42960fbd012",
+      "revision": "9547a1d93558c5838f734357c695fee92be905f7",
+      "verification": "PyPI source archive SHA256 verified; setup.py, README.md, all three package Python files and user_agents.zip are byte identical to pinned source; no signature verification or separate dataset-rights clearance claimed",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/random-user-agent-LICENSE.txt",
+          "sha256": "96cefadcedce77a41321134f44f8675d174e7d06aa6dc32215e5f03f99e49628",
+          "url": "https://raw.githubusercontent.com/Luqman-Ud-Din/random_user_agent/9547a1d93558c5838f734357c695fee92be905f7/LICENSE"
+        }
+      ],
+      "source_evidence": {
+        "revision": "9547a1d93558c5838f734357c695fee92be905f7",
+        "exactPublishedFiles": [
+          "setup.py",
+          "README.md",
+          "random_user_agent/params.py",
+          "random_user_agent/user_agent.py",
+          "random_user_agent/__init__.py",
+          "random_user_agent/data/user_agents.zip"
+        ],
+        "separateDataRightsReviewRequired": true
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "package": "natural-compare",
+      "version": "1.4.0",
+      "metadata_url": "https://registry.npmjs.org/natural-compare/1.4.0",
+      "artifact_sha256": "5e5569ecd12064f73632a8c18a45b1d1de4a27b699a671864801f1c35ee779ee",
+      "revision": "eec83eee67cfac84d6db30cdd65363f155673770",
+      "verification": "npm gitHead and archive integrity verified; index.js is byte identical; package name differs from natural-compare-lite and published README changes two external links; pinned original README retains dated copyright and links to the author license; author text retrieved over HTTPS and preserved unchanged; no historical author-page bytes or signature verification claimed",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/natural-compare-README.txt",
+          "sha256": "9a97891a8e69da238853b1a512ae6ea8797072e9aad5bb25449b798deaab986e",
+          "url": "https://raw.githubusercontent.com/litejs/natural-compare-lite/eec83eee67cfac84d6db30cdd65363f155673770/README.md"
+        },
+        {
+          "file": "docs/upstream-notices/natural-compare-LICENSE.txt",
+          "sha256": "353fe762ba595bf1ffe786acf0f5984bb164205901d74f258af195fc8228c67d",
+          "url": "https://lauri.rooden.ee/mit-license.txt"
+        }
+      ],
+      "source_evidence": {
+        "exactPublishedFiles": [
+          "index.js"
+        ],
+        "indexJsSha256": "15f5c6fd3086eb01f2beede34bf23a84f3ca2b9f4a87ec86c1bfc2045b99c6e3",
+        "declaredLicense": "MIT",
+        "datedCopyrightInPinnedReadme": "2012-2015 Lauri Rooden",
+        "authorLicenseFetched": "2026-10-13",
+        "historicalAuthorPageVerified": false
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/json5",
+      "version": "0.0.29",
+      "metadata_url": "https://registry.npmjs.org/%40types%2Fjson5/0.0.29",
+      "artifact_sha256": "439d14e46f574bc1a62a72ad4598e7f22ebd8021410ab7d869723801c436e95d",
+      "revision": "337587de8c13868283993bfacdcdd1a0f3291e7f",
+      "verification": "npm archive integrity verified; published index.d.ts is byte identical to pinned upstream definition; original root MIT notice explicitly attributes copyrights to contributors listed at each definition header; package credits match Jason Swearingen; published metadata names old types-2.0 branch which is now unavailable; no published gitHead or signature verification claimed",
+      "notices": [
+        {
+          "file": "docs/upstream-notices/definitelytyped-json5-LICENSE.txt",
+          "sha256": "0a48f63d7d32a49d196dce4b2e0cbc236c2cc8fef42cb20e005e4d5f813cc8f6",
+          "url": "https://raw.githubusercontent.com/DefinitelyTyped/DefinitelyTyped/337587de8c13868283993bfacdcdd1a0f3291e7f/LICENSE"
+        },
+        {
+          "file": "docs/upstream-notices/definitelytyped-json5-definition.txt",
+          "sha256": "c5a14bdeb170e0e67fb4200c54e0e02fd0ec94aca894c212c9d43c2916891542",
+          "url": "https://raw.githubusercontent.com/DefinitelyTyped/DefinitelyTyped/337587de8c13868283993bfacdcdd1a0f3291e7f/json5/index.d.ts"
+        }
+      ],
+      "source_evidence": {
+        "exactPublishedFiles": [
+          "index.d.ts"
+        ],
+        "definitionSha256": "c5a14bdeb170e0e67fb4200c54e0e02fd0ec94aca894c212c9d43c2916891542",
+        "gitHeadAvailable": false
+      }
+    }
+  ]
+}

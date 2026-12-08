@@ -1,0 +1,85 @@
+{
+  "checkedDate": "2026-10-13",
+  "source": "Public npm latest metadata plus official ESLint support and migration documentation; no provider credentials or package execution",
+  "installedEslint": "9.39.5",
+  "supportedMajor": 10,
+  "upgradeApplied": false,
+  "reason": "Latest published React, import and JSX accessibility plugins do not declare ESLint 10 peer support. Preserve the reviewed 62-rule policy until compatible releases can pass a clean installation and rule parity checks.",
+  "blockingPackages": [
+    "eslint-plugin-react",
+    "eslint-plugin-import",
+    "eslint-plugin-jsx-a11y"
+  ],
+  "records": [
+    {
+      "package": "eslint",
+      "latestPublishedVersion": "10.12.0",
+      "peerDependencies": {
+        "jiti": "*"
+      },
+      "metadataUrl": "https://registry.npmjs.org/eslint/latest"
+    },
+    {
+      "package": "@typescript-eslint/parser",
+      "latestPublishedVersion": "8.71.2",
+      "peerDependencies": {
+        "eslint": "^8.57.0 || ^9.0.0 || ^10.0.0",
+        "typescript": ">=4.8.4 <6.1.0"
+      },
+      "declaresEslint10Compatibility": true,
+      "metadataUrl": "https://registry.npmjs.org/@typescript-eslint%2fparser/latest"
+    },
+    {
+      "package": "eslint-plugin-react",
+      "latestPublishedVersion": "7.37.5",
+      "peerDependencies": {
+        "eslint": "^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7"
+      },
+      "declaresEslint10Compatibility": false,
+      "metadataUrl": "https://registry.npmjs.org/eslint-plugin-react/latest"
+    },
+    {
+      "package": "eslint-plugin-react-hooks",
+      "latestPublishedVersion": "7.1.1",
+      "peerDependencies": {
+        "eslint": "^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0 || ^10.0.0"
+      },
+      "declaresEslint10Compatibility": true,
+      "metadataUrl": "https://registry.npmjs.org/eslint-plugin-react-hooks/latest"
+    },
+    {
+      "package": "eslint-plugin-import",
+      "latestPublishedVersion": "2.32.0",
+      "peerDependencies": {
+        "eslint": "^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9"
+      },
+      "declaresEslint10Compatibility": false,
+      "metadataUrl": "https://registry.npmjs.org/eslint-plugin-import/latest"
+    },
+    {
+      "package": "eslint-plugin-jsx-a11y",
+      "latestPublishedVersion": "6.10.2",
+      "peerDependencies": {
+        "eslint": "^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9"
+      },
+      "declaresEslint10Compatibility": false,
+      "metadataUrl": "https://registry.npmjs.org/eslint-plugin-jsx-a11y/latest"
+    },
+    {
+      "package": "@eslint-community/eslint-utils",
+      "latestPublishedVersion": "4.10.1",
+      "peerDependencies": {
+        "eslint": "^6.0.0 || ^7.0.0 || >=8.0.0"
+      },
+      "declaresEslint10Compatibility": true,
+      "metadataUrl": "https://registry.npmjs.org/@eslint-community%2feslint-utils/latest"
+    }
+  ],
+  "officialSources": [
+    "https://eslint.org/version-support/",
+    "https://eslint.org/docs/latest/use/migrate-to-10.0.0",
+    "https://github.com/jsx-eslint/eslint-plugin-react/issues/3977"
+  ],
+  "bypassesUsed": [],
+  "releaseApproved": false
+}

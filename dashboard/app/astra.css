@@ -1,0 +1,270 @@
+/* Astra: a continuous sky, independent constellations, quiet working controls. */
+body:has(.cosmos-app) { margin:0; background:#020711; }
+body:has(.cosmos-app[data-theme="light"]) { background:#fcfcff; }
+.cosmos-app[data-theme="dark"] { background:#020711; }
+.cosmos-app[data-theme="dark"]::before {
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+  background:#020711 url('/art/astra-sky-v2.webp') center / cover no-repeat;
+}
+.cosmos-app[data-theme="light"]::before {
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+  background:linear-gradient(#faf8ff3d,#faf8ff3d),#faf8ff url('/art/astra-sky-light-v1.webp') center / cover no-repeat;
+}
+.cosmos-app[data-theme="light"] .cosmos-sidebar {
+  background:linear-gradient(180deg,#fcfbfff0,#f6f3ffeb);
+  backdrop-filter:blur(18px); border-right:1px solid var(--line);
+}
+.cosmos-app[data-theme="light"]:not([data-view="universe"]) .cosmos-main { background:#faf8ffa6; }
+.cosmos-app > .cosmos-sidebar { z-index:20; }
+.cosmos-app > .cosmos-main { position:relative; z-index:2; }
+.cosmos-app[data-theme="dark"] .cosmos-sidebar {
+  background:linear-gradient(180deg,#050a16ed,#030814f0);
+  backdrop-filter:blur(18px);
+  border-right:1px solid #a4b6e210;
+}
+.cosmos-app[data-view] .cosmos-main { background:transparent; }
+.cosmos-app[data-view="universe"] .page-heading { align-items:flex-start; margin-top:0; gap:18px; }
+.cosmos-app[data-view="universe"] .page-heading h1 { font-family:Georgia,serif; font-size:clamp(32px,3vw,44px); letter-spacing:-1.5px; font-weight:400; }
+.cosmos-app[data-view="universe"] .page-heading p { margin-top:9px; color:#98a8c3; font-size:12px; letter-spacing:.4px; }
+.cosmos-app[data-theme="light"][data-view="universe"] .page-heading p { color:var(--muted); }
+.cosmos-app[data-view="universe"] .boundaries-button { margin:7px 0 0; min-height:36px; font-size:11px !important; padding:8px 13px; background:#070d1980; border-color:#afc0e521; }
+.cosmos-app[data-theme="light"] .boundaries-button { background:#ffffff80; border-color:var(--line); }
+@media(min-width:901px) {
+  .cosmos-sidebar { width:164px; padding:30px 16px 24px; }
+  .cosmos-main { margin-left:164px; padding:26px 36px 0; max-width:none; }
+  .cosmos-brand { flex-direction:column; gap:8px; width:100%; font:20px Georgia,serif; letter-spacing:2.7px; }
+  .brand-two { font:inherit; margin-left:5px; vertical-align:baseline; color:inherit; }
+  .workspace-label { text-align:center; padding:10px 0 0; letter-spacing:1.3px; font-size:9px; }
+  .cosmos-sidebar nav { margin-top:40px; }
+  .nav-item { min-height:44px; margin-bottom:6px; border-radius:6px; }
+  .nav-item.active { background:linear-gradient(90deg,#627ad525,#627ad505); }
+  .nav-item.active:before { left:0; width:2px; }
+  .cosmos-app[data-view="universe"] .workspace-topline { position:absolute; right:36px; top:29px; min-height:30px; z-index:3; }
+  .cosmos-app[data-view="universe"] .breadcrumb { display:none; }
+  .cosmos-app[data-view="universe"] .page-heading { flex-direction:column; gap:13px; }
+  .cosmos-app[data-view="universe"] .boundaries-button { position:absolute; left:36px; top:107px; z-index:3; }
+}
+.cosmos-app[data-view="universe"] .universe-stage {
+  background:transparent; margin:8px -12px 0;
+  height:clamp(390px,50vh,450px); min-height:390px; aspect-ratio:auto;
+  overflow:visible; isolation:isolate;
+}
+.scene-motion { position:absolute; inset:0; pointer-events:none; z-index:0; }
+.scene-nebula { position:absolute; inset:0; opacity:.3; background:radial-gradient(ellipse at 50% 50%,#6a508822,transparent 45%); }
+.cosmos-app[data-theme="light"] .scene-nebula { opacity:.15; }
+.cosmos-app[data-theme="light"] .scene-pointer-light { background:radial-gradient(240px circle at var(--pointer-x,50%) var(--pointer-y,50%),#5e44b00d,transparent 75%); }
+.scene-pointer-light { position:absolute; inset:0; opacity:var(--pointer-light,0); background:radial-gradient(240px circle at var(--pointer-x,50%) var(--pointer-y,50%),#a8bfff0c,transparent 75%); transition:opacity .4s; }
+.scene-flows { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.infall { opacity:.4; transition:opacity .3s; }
+.flow-core-shadow { rx:5.5%; ry:15%; }
+.flow-filament { stroke:url(#infall-color); stroke-width:.6; filter:drop-shadow(0 0 3px #9279e3); }
+.filament-wide { stroke-width:16; opacity:.14; filter:blur(7px); }
+.flow-signal { stroke:#d0d8ff; stroke-width:1; stroke-dasharray:2 45; opacity:.4; filter:drop-shadow(0 0 3px #a8bfff); }
+.cosmos-app[data-theme="light"] .flow-filament { stroke:#8274ba; filter:drop-shadow(0 0 3px #9384c640); }
+.cosmos-app[data-theme="light"] .flow-signal { stroke:#6351a8; filter:drop-shadow(0 0 3px #9384c640); }
+.cosmos-app[data-motion="on"] .flow-signal { animation:infall-travel 8s linear infinite; }
+.infall:nth-child(2) .flow-signal { animation-delay:-3s; }
+.infall:nth-child(3) .flow-signal { animation-delay:-5s; }
+.infall:nth-child(4) .flow-signal { animation-delay:-1s; }
+.universe-stage:has(.agent-hawk:is(:hover,:focus-visible)) .infall-hawk,
+.universe-stage:has(.agent-owl:is(:hover,:focus-visible)) .infall-owl,
+.universe-stage:has(.agent-beaver:is(:hover,:focus-visible)) .infall-beaver,
+.universe-stage:has(.agent-octopus:is(:hover,:focus-visible)) .infall-octopus,
+.universe-stage:has(.agent-gekko:is(:hover,:focus-visible)) .infall { opacity:1; }
+.universe-stage:has(.celestial-agent:is(:hover,:focus-visible)) .infall:not(:hover) .filament-wide { opacity:.26; }
+.cosmos-app[data-view="universe"] .universe-stage > .starfield { display:none; }
+.cosmos-app:not(:has(.cosmic-weather[data-renderer="three"])) .universe-stage > .starfield { display:block; opacity:.3; }
+.cosmos-app[data-view="universe"] .universe-stage .universe-caption,.cosmos-app[data-view="universe"] .universe-stage .universe-footnote { display:none; }
+.cosmos-app[data-view="universe"] .universe-stage .celestial-agent {
+  width:250px; height:230px; border:0; border-radius:40%;
+  background:none; box-shadow:none; padding:0; z-index:2;
+  transform:translate(-50%,-50%);
+  transition:filter .3s; color:#d6e0ff;
+}
+.cosmos-app[data-view="universe"] .universe-stage .agent-hawk { left:23%; top:29%; }
+.cosmos-app[data-view="universe"] .universe-stage .agent-owl { left:77%; top:24%; }
+.cosmos-app[data-view="universe"] .universe-stage .agent-beaver { left:23%; top:77%; height:190px; }
+.cosmos-app[data-view="universe"] .universe-stage .agent-octopus { left:77%; top:77%; height:215px; }
+.cosmos-app[data-view="universe"] .universe-stage .agent-gekko { left:50%; top:50%; width:300px; height:290px; z-index:3; }
+.constellation-image { display:none; }
+.cosmos-app .constellation-image {
+  display:block; flex-shrink:0; background-image:url('/art/astra-constellations-v2.webp');
+  background-repeat:no-repeat;
+  mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent),linear-gradient(0deg,transparent,#000 4%,#000 96%,transparent);
+  mask-composite:intersect;
+  transition:filter .4s,scale .5s cubic-bezier(.2,.7,.2,1);
+  pointer-events:none;
+}
+.cosmos-app[data-theme="light"] .constellation-image { filter:invert(1) hue-rotate(190deg) saturate(.65) contrast(.86); }
+.image-hawk { width:250px; height:187px; background-size:237.77% 212.01%; background-position:8.65% 6.10%; }
+.image-owl { width:120px; height:193px; background-size:581.82% 240.94%; background-position:83.49% 14.19%; }
+.image-beaver { width:250px; height:150px; background-size:234.5% 259.9%; background-position:7.72% 90.32%; }
+.image-octopus { width:225px; height:184px; background-size:286.57% 233.26%; background-position:93.5% 89.23%; }
+.cosmos-app .constellation-art { display:none; }
+.dialog-agent-art .image-hawk { width:210px; height:157px; }
+.dialog-agent-art .image-owl { width:100px; height:161px; }
+.dialog-agent-art .image-beaver { width:215px; height:129px; }
+.dialog-agent-art .image-octopus { width:195px; height:160px; }
+.roster-art .image-hawk { width:110px; height:83px; }
+.roster-art .image-owl { width:56px; height:90px; }
+.roster-art .image-beaver { width:115px; height:69px; }
+.roster-art .image-octopus { width:105px; height:86px; }
+.cosmos-app .roster-art .black-hole { width:110px; height:84px; transform:none; }
+.cosmos-app[data-view="universe"] .universe-stage .black-hole { width:300px; height:225px; flex-shrink:0; }
+.cosmos-app:has(.cosmic-weather[data-renderer="three"]) .universe-stage .singularity { visibility:hidden; }
+.cosmos-app[data-view="universe"] .universe-stage .agent-name { position:static; margin:0; white-space:nowrap; font:24px/1.2 Georgia,serif; color:#edf2ff; text-shadow:0 2px 12px #020711; }
+.cosmos-app[data-view="universe"] .universe-stage .agent-gekko .agent-name { font-size:25px; letter-spacing:5px; margin-top:0; text-transform:uppercase; }
+.cosmos-app[data-view="universe"] .universe-stage .agent-role { position:static; margin-top:6px; color:#b0bfda; font-size:11px; white-space:nowrap; text-shadow:0 1px 6px #020711,0 0 10px #020711; }
+.cosmos-app[data-theme="light"] .universe-stage .agent-name { color:var(--text); text-shadow:none; }
+.cosmos-app[data-theme="light"] .universe-stage .agent-role { color:var(--muted); text-shadow:none; }
+.cosmos-app[data-view="universe"] .universe-stage .agent-explore { position:static; margin-top:9px; opacity:0; transform:none; color:#c1d3ff; font-size:10px; }
+.cosmos-app[data-view="universe"] .universe-stage .celestial-agent:is(:hover,:focus-visible) .agent-explore { opacity:1; }
+.cosmos-app[data-view="universe"] .universe-stage .celestial-agent:is(:hover,:focus-visible) .constellation-image { filter:brightness(1.3) drop-shadow(0 0 10px #8da9ff65); scale:1.07; }
+.cosmos-app[data-theme="light"] .universe-stage .celestial-agent:is(:hover,:focus-visible) .constellation-image { filter:invert(1) hue-rotate(190deg) saturate(.85) contrast(.9) drop-shadow(0 0 8px #6d5caa30); }
+.cosmos-app[data-theme="light"] .universe-stage .agent-explore { color:var(--accent); }
+.cosmos-app[data-view="universe"] .universe-stage .celestial-agent:is(:hover,:focus-visible) .agent-name { color:#fff2d5; }
+.cosmos-app[data-theme="light"] .universe-stage .celestial-agent:is(:hover,:focus-visible) .agent-name { color:var(--accent); }
+.cosmos-app[data-view="universe"] .universe-stage .celestial-agent:focus-visible { outline:1px solid #9ab4ff; outline-offset:8px; }
+.cosmos-app[data-theme="light"] .universe-stage .celestial-agent:focus-visible { outline:2px solid var(--accent); }
+.cosmos-app[data-motion="on"] .constellation-image { animation:constellation-drift 11s ease-in-out infinite alternate; }
+.cosmos-app[data-motion="on"] .image-owl { animation-delay:-4s; animation-duration:13s; }
+.cosmos-app[data-motion="on"] .image-beaver { animation-delay:-8s; animation-duration:14s; }
+.cosmos-app[data-motion="on"] .image-octopus { animation-delay:-2s; animation-duration:12s; }
+.cosmos-app[data-view="universe"] .overview-bottom { margin-top:30px; padding:0 0 15px; border:0; gap:18px; grid-template-columns:1.25fr 1fr; }
+.cosmos-app[data-view="universe"] .orbit-summary,.cosmos-app[data-view="universe"] .journal-summary {
+  border:1px solid #adc1ec1a; border-radius:10px; padding:15px 20px;
+  background:linear-gradient(130deg,#071020c9,#050b17df);
+  backdrop-filter:blur(16px);
+}
+.cosmos-app[data-theme="light"][data-view="universe"] .orbit-summary,.cosmos-app[data-theme="light"][data-view="universe"] .journal-summary { background:linear-gradient(130deg,#ffffffb8,#faf8ffe3); border-color:var(--line); }
+.cosmos-app[data-view="universe"] .section-heading h2 { font:21px Georgia,serif; }
+.cosmos-app[data-view="universe"] .section-heading .text-button { min-height:30px; }
+.cosmos-app[data-view="universe"] .orbit-list { flex-direction:column; gap:0; margin-top:8px; }
+.cosmos-app[data-view="universe"] .orbit-list button { width:100%; min-height:47px; background:none; border:0; border-top:1px solid #adc1ec14; padding:6px 2px; border-radius:0; gap:14px; }
+.cosmos-app[data-view="universe"] .orbit-list strong { font-size:12px; line-height:16px; }
+.cosmos-app[data-view="universe"] .orbit-list small { font-size:9px; line-height:12px; margin-top:3px; }
+.cosmos-app[data-view="universe"] .orbit-list button:hover { background:#a3baff08; }
+.cosmos-app[data-theme="light"][data-view="universe"] .orbit-list button { border-top-color:var(--line); }
+.cosmos-app[data-theme="light"][data-view="universe"] .orbit-list button:hover { background:var(--accent-soft); }
+.cosmos-app[data-theme="light"] .provider-alpaca { color:#91611c; }
+.cosmos-app[data-theme="light"] .provider-moomoo { color:#975733; }
+.cosmos-app[data-theme="light"] .source-dot { background:#5543a3; }
+.cosmos-app[data-theme="light"] .source-imported { background:#956021; }
+.cosmos-app[data-theme="light"] .source-broker { background:#16757c; }
+.cosmos-app[data-theme="light"] .source-manual { background:#7c4397; }
+.cosmos-app[data-view="universe"] .mini-orbit { width:29px; height:18px; }
+.cosmos-app[data-view="universe"] .journal-empty { padding:19px 0 0; }
+.cosmos-app[data-view="universe"] .workspace-footer { margin-top:auto; padding:20px 0; }
+.cosmos-app[data-motion="on"] .cosmos-dialog[open] { animation:panel-arrive .25s cubic-bezier(.2,.7,.2,1); }
+.three-universe { position:fixed; inset:0; z-index:1; pointer-events:none; opacity:1; }
+.three-universe canvas { display:block; width:100%; height:100%; }
+@keyframes infall-travel { to { stroke-dashoffset:-136; } }
+@keyframes constellation-drift { from { transform:translate(0,2px) rotate(-.5deg); } to { transform:translate(2px,-5px) rotate(.5deg); } }
+@keyframes panel-arrive { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:none; } }
+@media(min-width:601px) and (max-width:1100px) {
+  .cosmos-app[data-view="universe"] .universe-stage .celestial-agent { scale:.83; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-gekko { scale:1; }
+}
+@media(max-width:600px) {
+  .cosmos-app[data-view="universe"] .page-heading { margin-top:19px; }
+  .cosmos-app[data-view="universe"] .page-heading h1 { font-size:33px; }
+  .cosmos-app[data-view="universe"] .universe-stage { height:480px; min-height:480px; margin:0 -12px; padding:0; display:block; }
+  .cosmos-app[data-view="universe"] .universe-stage .celestial-agent { position:absolute; width:148px; height:154px; border:0; background:none; padding:0; transform:translate(-50%,-50%); }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-hawk { left:23%; top:22%; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-owl { left:77%; top:22%; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-beaver { left:23%; top:80%; height:125px; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-octopus { left:77%; top:80%; height:150px; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-gekko { left:50%; top:52%; width:100px; height:116px; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-gekko .black-hole { position:absolute; top:-34px; width:185px; height:140px; transform:none; margin:0; pointer-events:none; }
+  .image-hawk { width:145px; height:108px; }
+  .image-owl { width:73px; height:117px; }
+  .image-beaver { width:148px; height:89px; }
+  .image-octopus { width:127px; height:104px; }
+  .roster-art .image-hawk { width:80px; height:60px; }
+  .roster-art .image-owl { width:45px; height:72px; }
+  .roster-art .image-beaver { width:80px; height:48px; }
+  .roster-art .image-octopus { width:80px; height:66px; }
+  .cosmos-app .roster-art .black-hole { width:78px; height:65px; transform:none; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-name { font-size:20px; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-gekko .agent-name { font-size:20px; letter-spacing:4px; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-gekko .agent-name { position:absolute; top:103px; pointer-events:none; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-gekko .agent-role { position:absolute; top:129px; pointer-events:none; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-role { font-size:9px; max-width:160px; }
+  .cosmos-app[data-view="universe"] .universe-stage .agent-explore { display:none; }
+  .scene-flows { opacity:.6; }
+  .flow-core-shadow { cy:47.5%; rx:12%; ry:9%; }
+  .cosmos-app[data-view="universe"] .overview-bottom { grid-template-columns:1fr; gap:12px; margin-top:0; }
+  .cosmos-app[data-view="universe"] .journal-summary { margin:0; }
+  .cosmos-app[data-view="universe"] .workspace-footer { padding-bottom:10px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .cosmos-app .scene-pointer-light { display:none; }
+}
+.cosmos-app[data-motion="off"] .scene-pointer-light { display:none; }
+/* Paper bridge uses the existing working-control vocabulary. */
+.paper-connection { margin:20px 0 28px; padding:24px; border:1px solid var(--line,#314056); border-radius:12px; background:#0b1220ed; }
+.cosmos-app[data-theme="light"] .paper-connection { background:#fcfbffed; }
+.paper-connection p { margin:14px 0; }
+.paper-connection code { display:block; overflow-wrap:anywhere; font-size:12px; margin:16px 0; }
+.paper-connection label { display:block; margin:14px 0 8px; }
+.paper-pairing { display:flex; gap:12px; flex-wrap:wrap; }
+.paper-pairing input { flex:1; min-width:160px; border:1px solid var(--line); border-radius:8px; background:var(--surface); color:inherit; padding:12px; }
+.paper-event-list article { display:grid; grid-template-columns:1fr 1fr 2fr; gap:12px; padding:16px 0; border-bottom:1px solid var(--line); }
+.paper-event-list small { grid-column:1 / -1; }
+.paper-review-item { padding:20px 0; border-bottom:1px solid var(--line,#314056); }
+.paper-review-item .toolbar-buttons { margin-top:16px; flex-wrap:wrap; }
+@media(max-width:600px) { .paper-event-list article { grid-template-columns:1fr; } .paper-pairing button { width:100%; } }
+
+
+/* Operational paper controls use the existing theme palette and quiet hierarchy. */
+.paper-account-grid { display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:22px;margin:24px 0; }
+.paper-account-grid dt { color:var(--muted);font-size:12px;margin-bottom:7px; }
+.paper-account-grid dd { margin:0;color:var(--text);font-size:19px; }
+.paper-desk-form { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px 0; }
+.paper-desk-form label { display:grid;gap:9px;color:var(--muted);font-size:12px; }
+.paper-desk-form input,.paper-desk-form select,.paper-desk-form textarea { width:100%;min-width:0;padding:12px;border:1px solid var(--line);border-radius:7px;color:var(--text);background:var(--surface);font:inherit; }
+.paper-desk-form input:focus-visible,.paper-desk-form select:focus-visible,.paper-desk-form textarea:focus-visible { outline:2px solid var(--accent);outline-offset:3px; }
+.paper-desk-form button { justify-self:start; }
+.paper-form-wide { grid-column:1/-1; }
+.paper-evidence { border-block:1px solid var(--line);padding:18px 0;margin:22px 0; }
+.paper-evidence summary { cursor:pointer;color:var(--text);padding:5px 0; }
+.paper-quotes { display:flex;gap:20px;flex-wrap:wrap;margin:18px 0 28px; }
+.paper-quotes span { color:var(--text);font-size:13px; }
+.paper-quotes small { display:block;color:var(--muted);font-size:11px;margin-top:6px; }
+.paper-confirmation { border-left:2px solid var(--accent);padding-left:18px; }
+.paper-confirmation button { margin:0 12px 12px 0; }
+@media(max-width:600px) { .paper-desk-form { grid-template-columns:minmax(0,1fr); } .paper-account-grid { grid-template-columns:repeat(2,minmax(0,1fr));gap:18px; } }
+
+.paper-event-detail { grid-column:1/-1;color:var(--muted);font-size:12px;line-height:1.7;overflow-wrap:anywhere; }
+
+.paper-onboarding ol { margin:20px 0 0;padding-left:20px;display:grid;gap:18px; }
+.paper-onboarding li { padding-left:8px;color:var(--muted); }
+.paper-onboarding li span { color:var(--text); }
+.paper-onboarding li small { display:block;font-size:12px;line-height:1.6;margin-top:5px; }
+
+/* Research keeps the universe quiet and the reasoning readable. */
+.research-watchlist { display:grid;gap:8px;margin:20px 0; }
+.research-watchlist p { display:flex;flex-wrap:wrap;gap:16px;align-items:baseline;margin:0; }
+.research-watchlist span { color:var(--muted);font-size:12px;overflow-wrap:anywhere; }
+.research-timeline { list-style:none;margin:24px 0;padding:0; }
+.research-timeline li { padding:16px 0;border-bottom:1px solid var(--line); }
+.research-timeline li>div { display:flex;gap:20px;align-items:baseline; }
+.research-timeline li span { color:var(--muted);font-size:11px; }
+.research-timeline li p { color:var(--muted);font-size:13px;max-width:72ch;line-height:1.7; }
+.paper-desk-form .research-attestation { display:flex;align-items:start;gap:12px;font-size:13px;line-height:1.6; }
+.paper-desk-form .research-attestation input { width:18px;height:18px;flex-shrink:0;margin-top:3px;accent-color:var(--accent); }
+.research-desk time { color:var(--muted);font-size:12px; }
+@media(max-width:600px) { .research-watchlist p { flex-direction:column;gap:4px; } }
+
+.journal-source-tabs { max-width:100%;flex-wrap:wrap; }
+.journal-source-tabs button { flex:1 1 auto; }
+
+/* Guided practice uses the existing dialog and paper typography. */
+.practice-guide { max-width:640px; }
+.practice-guide h3 { margin:20px 0 12px; }
+.practice-guide p { margin:14px 0;line-height:1.65; }
+.practice-guide label { display:block;margin:18px 0 8px; }
+.practice-guide select,.practice-guide textarea { width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);font:inherit; }
+.practice-guide blockquote { border-left:2px solid var(--accent);padding-left:16px;white-space:pre-wrap;overflow-wrap:anywhere;margin:20px 0; }
+.practice-guide ol { padding-left:22px;line-height:1.8; }
+.practice-actions { margin-top:24px; }

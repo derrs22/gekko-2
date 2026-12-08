@@ -1,0 +1,15 @@
+GEKKO 2 PAPER WORKSPACE
+
+1. Install Python 3.11 or newer.
+2. Extract the whole ZIP into a writable folder on your computer.
+3. On Windows, double-click Start Gekko 2.cmd. Keep its terminal open.
+   On macOS or Linux, open a terminal in the extracted folder and run:
+   python3 -m gekko2.local_api --dashboard dashboard/out --open-browser
+4. Open Connections, save your practice balance and limits, and connect
+   your own chart data or import a completed CSV. AI is optional.
+5. Open Markets & charts and research a US stock or ETF on your watchlist.
+   Review your results before approving any paper simulation.
+
+This beta uses simulated funds and keeps your workspace on your computer.
+Read README.md for setup help and docs/BACKUP_RECOVERY.md before moving or
+upgrading an existing workspace. Keep keys and workspace-data private.

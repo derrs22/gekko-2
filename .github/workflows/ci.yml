@@ -1,0 +1,97 @@
+name: Paper workspace checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper-checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    # Public standard runners only. Do not incur private-repository usage charges.
+    if: github.event.repository.private == false
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    defaults:
+      run:
+        shell: bash
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install core test tools
+        run: python -m pip install -e '.[test]'
+      - name: Check supported paper core
+        run: python -m pytest -q tests/test_gekko2*.py
+      - name: Verify required public package contents
+        run: python tools/build_public_bundle.py --output dist/ci-source-review.zip
+      - name: Install locked dashboard dependencies
+        working-directory: dashboard
+        run: npm ci
+      - name: Check dashboard behavior
+        working-directory: dashboard
+        run: npm test
+      - name: Check dashboard lint
+        working-directory: dashboard
+        run: npm run lint
+      - name: Check dashboard types
+        working-directory: dashboard
+        run: npx --no-install tsc --noEmit
+      - name: Build dashboard
+        working-directory: dashboard
+        run: npm run build
+      - name: Audit all dashboard dependencies
+        working-directory: dashboard
+        run: npm audit --audit-level=high
+      - name: Build the hosted demo and local download
+        if: runner.os == 'Linux'
+        run: python -m tools.build_hosted_demo
+
+  research-audit:
+    # Separate from the SDK-free core check; public standard runner only.
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: '3.11'
+      - name: Resolve optional research runtime without provider calls
+        run: |
+          python -m venv "$RUNNER_TEMP/gekko2-research"
+          "$RUNNER_TEMP/gekko2-research/bin/python" -m pip install -e '.[research]'
+          "$RUNNER_TEMP/gekko2-research/bin/python" -m pip check
+          mkdir -p dist
+          "$RUNNER_TEMP/gekko2-research/bin/python" -m pip freeze --exclude-editable > dist/research-requirements.txt
+      - name: Install isolated audit tool
+        run: |
+          python -m venv "$RUNNER_TEMP/gekko2-auditor"
+          "$RUNNER_TEMP/gekko2-auditor/bin/python" -m pip install 'pip-audit==2.10.1'
+      - name: Audit fully resolved research dependencies
+        run: |
+          "$RUNNER_TEMP/gekko2-auditor/bin/python" -m pip_audit --strict --no-deps --disable-pip --requirement dist/research-requirements.txt

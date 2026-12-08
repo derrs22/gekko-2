@@ -1,0 +1,12 @@
+Gekko 2
+Copyright 2026 Gekko 2 contributors
+
+Original project code is licensed under Apache License 2.0.
+Third-party dependencies retain their own licenses and notices.
+See docs/THIRD_PARTY_NOTICES.txt, docs/DEPENDENCY_LICENSES.json,
+docs/PYTHON_RESEARCH_NOTICES.txt, docs/PYTHON_RESEARCH_LICENSES.json
+and docs/PUBLIC_ASSETS.md.
+Instrument font binaries retain SIL Open Font License 1.1; original notices are in dashboard/public/fonts.
+Next lint rules retain the original MIT license in dashboard/vendor/next-lint/LICENSE.txt.
+Only the directory scanner is adapted; original archive hashes and modifications are recorded there.
+Preserved Tailwind 3.4.13 CSS retains its original MIT text in dashboard/app/globals.css.
